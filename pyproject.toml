@@ -1,0 +1,21 @@
+[project]
+name = "swiss-civ-map-pipeline"
+version = "0.1.0"
+description = "Data pipeline for the Swiss Civ Map (public Swiss open data -> hex grid)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "requests",
+  "numpy",
+  "pandas",
+  "pyarrow",
+  "geopandas",
+  "pyogrio",
+  "shapely>=2",
+  "rasterio",
+  "xarray",
+  "netCDF4",
+  "h5netcdf",
+  "scipy",
+]
+[tool.uv]
+package = false

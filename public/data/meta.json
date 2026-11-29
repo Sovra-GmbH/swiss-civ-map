@@ -1,0 +1,1374 @@
+{
+ "built": "2026-11-28T14:35:25+00:00",
+ "hexSizeM": 2000.0,
+ "hexAreaKm2": 3.464,
+ "crs": "EPSG:2056 (LV95)",
+ "gtfsDay": "2026-12-02 19590 rail trips",
+ "terrainThresholds": {
+  "lake": "lake_frac >= 0.5",
+  "glacier": "glacier_frac >= 0.35",
+  "urban": "settlement share (Arealstatistik classes 1-5) >= 0.40 or population density >= 2500/km²",
+  "mountain": "mean elevation >= 1900 m, or rock+scree (TLMRegio) >= 0.40, or mean slope >= 27°",
+  "marsh": "marsh (TLMRegio Sumpf) >= 0.20",
+  "vineyard": "orchard/vineyard/horticulture share (Arealstatistik class 6) >= 0.15, or TLMRegio Reben+Obstanlage >= 0.20",
+  "forest": "forest share (Arealstatistik classes 10-12) >= 0.50",
+  "hills": "mean slope >= 12°",
+  "plains": "arable share (Arealstatistik class 7) >= 0.30",
+  "grassland": "otherwise (meadows, pastures, alpine pastures)"
+ },
+ "checks": {
+  "arealstatistik_national_shares": {
+   "lu_settlement": 0.0802,
+   "lu_orchard_vine": 0.0113,
+   "lu_arable": 0.0918,
+   "lu_meadow": 0.1262,
+   "lu_alpine": 0.1216,
+   "lu_forest": 0.3181,
+   "lu_water": 0.0432,
+   "lu_unprod_veg": 0.0705,
+   "lu_bare": 0.1121,
+   "lu_glacier": 0.0249
+  },
+  "arealstatistik_points": 4129072,
+  "arealstatistik_vineyard_hectares": 15544,
+  "arealstatistik_points_outside_domain": 14,
+  "statpop_hectare_sum": 9200103,
+  "statpop_hectare_rows": 347956,
+  "statpop_hectare_noloc_rows": 1920,
+  "statpop_gemeinde_sum": 9127125,
+  "pop_on_hexes": 9200103,
+  "pop_hectares_outside_hexes": 0,
+  "statent_year": "2024",
+  "statent_jobs_total_CH": 5681021.0,
+  "statent_jobs_sum_gemeinden": 5680927.0,
+  "statent_unmatched_gemeinden_2026": [],
+  "jobs_on_hexes": 5680927,
+  "terrain_counts": {
+   "lake": 393,
+   "glacier": 326,
+   "mountain": 4407,
+   "hills": 1235,
+   "forest": 2282,
+   "grassland": 1489,
+   "plains": 1592,
+   "vineyard": 185,
+   "urban": 478,
+   "marsh": 58
+  },
+  "statpop_gemeinden_remapped_2026": [
+   700,
+   2016,
+   2027,
+   2278,
+   2520,
+   2529,
+   4122
+  ],
+  "statpop_gemeinden_not_in_boundaries": [],
+  "capitals_found": 27,
+  "capital_cantons_covered": 26,
+  "bern_hex": 2647,
+  "bern_federal_capital": true,
+  "elec_plants_located_by_municipality": 2541,
+  "elec_plants_unlocated_kw": 2923.1700000000005,
+  "elec_plants": 345190,
+  "elec_plants_without_coords": 2574,
+  "elec_plants_without_coords_kw": 2294307.4400000004,
+  "elec_kw_total": 25904474.619999997,
+  "elec_kw_by_kind": {
+   "biomass": 243624.0,
+   "hydro": 12880144.0,
+   "nuclear": 3014600.0,
+   "other": 652564.0,
+   "solar": 9003852.0,
+   "wind": 109690.0
+  },
+  "hydro_plants": 724,
+  "hydro_mw_total": 17230,
+  "hydro_gwh_expected_total": 40036,
+  "cableways_federal": 650,
+  "winter_lifts": 1822,
+  "unesco_c_buffer_zones_excluded": 62,
+  "unesco_c_features": 71,
+  "unesco_c_hexes": 153,
+  "unesco_n_features": 8,
+  "unesco_n_hexes": 475,
+  "npark_features": 2,
+  "npark_hexes": 80,
+  "bln_features": 174,
+  "bln_hexes": 3952,
+  "ibex_features": 41,
+  "ibex_hexes": 3628,
+  "kgs_objects": 3434,
+  "kgs_categories": {
+   "A.A": 3434
+  },
+  "rail_stations_in_ch": 1683,
+  "rail_departures_total": 165203,
+  "gtfs_pair_trips_total": 188653,
+  "gtfs_pair_trips_crossborder_or_abroad": 39119,
+  "gtfs_pair_trips_stop_off_rail_graph": 0,
+  "gtfs_pair_trips_same_hex": 25036,
+  "gtfs_pair_trips_routed": 124274,
+  "gtfs_pair_trips_unreachable_on_graph": 224,
+  "rail_edges": 3058,
+  "rail_edges_with_trips": 2635,
+  "rail_edges_with_are_load": 2735,
+  "cantons": 26,
+  "canton_pop_sum": 9127125,
+  "lake_probes": {
+   "Lac Léman": {
+    "nearest_lake_hex": 1362,
+    "km": 0.69,
+    "lake_frac": 1.0,
+    "ok": true
+   },
+   "Bodensee": {
+    "nearest_lake_hex": 7804,
+    "km": 1.0,
+    "lake_frac": 1.0,
+    "ok": true
+   },
+   "Lac de Neuchâtel": {
+    "nearest_lake_hex": 991,
+    "km": 0.07,
+    "lake_frac": 1.0,
+    "ok": true
+   },
+   "Zürichsee": {
+    "nearest_lake_hex": 6544,
+    "km": 0.36,
+    "lake_frac": 0.75,
+    "ok": true
+   },
+   "Lago Maggiore": {
+    "nearest_lake_hex": 10329,
+    "km": 1.2,
+    "lake_frac": 0.58,
+    "ok": true
+   },
+   "Vierwaldstättersee": {
+    "nearest_lake_hex": 6528,
+    "km": 1.36,
+    "lake_frac": 0.89,
+    "ok": true
+   },
+   "Lago di Lugano": {
+    "nearest_lake_hex": 11128,
+    "km": 0.34,
+    "lake_frac": 0.89,
+    "ok": true
+   }
+  }
+ },
+ "credits": [
+  {
+   "n": "1",
+   "layer": "Elevation, slope; 3D relief (pass 2)",
+   "publisher": "swisstopo",
+   "dataset": "ch.swisstopo.swissaltiregio (10 m national DTM, 2026-05 release)",
+   "download": "swissaltiregio_2056_5728.tif (COG, 9.6 GB), read remotely at its full 10 m resolution (one pass over 4.8 GB of COG tiles, each tile fetched once: 5.1 GB transferred incl. GDAL read-ahead, pipeline/check_fetch.py) and block-averaged by pipeline/fetch.py: exact 100 m hectare means for the hexes and centred 50 m means over Switzerland + 25 km for the relief tiles (re-read 28 Nov 2026; the first reads went through the COG overviews and were shifted, see \"Relief alignment\")",
+   "licence": "swisstopo OGD, with product-specific wording",
+   "credit": "Bundesamt für Landestopografie swisstopo; Tarquini S., I. Isola, M. Favalli, A. Battistini, G. Dotta (2023). TINITALY, a digital elevation model of Italy with a 10 meters cell size (Version 1.1). Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/tinitaly/1.1; DGM Österreich, geoland.at; DGM1, Bayerische Vermessungsverwaltung – www.geodaten.bayern.de; DGM1, Baden-Württemberg: LGL, www.lgl-bw.de, dl-de/by-2-0; RGEAlti, Institut National de l'information géographique et forestière, données originales téléchargées sur https://geoservices.ign.fr/rgealti#telechargement5m, mise à jour du juillet 2023",
+   "status": "ok"
+  },
+  {
+   "n": "2",
+   "layer": "Cantons, Gemeinden, national border",
+   "publisher": "swisstopo",
+   "dataset": "ch.swisstopo.swissboundaries3d item swissboundaries3d_2026-01",
+   "download": "GPKG zip",
+   "licence": "swisstopo OGD",
+   "credit": "© swisstopo (swissBOUNDARIES3D)",
+   "status": "ok"
+  },
+  {
+   "n": "3",
+   "layer": "Lakes, landcover (glacier, rock, marsh, vineyard, orchard), railways; pass 2: lake surfaces, rivers, roads, rail track, glaciers, land cover abroad",
+   "publisher": "swisstopo",
+   "dataset": "ch.swisstopo.swisstlmregio item swisstlmregio_2026",
+   "download": "GPKG zip",
+   "licence": "swisstopo OGD",
+   "credit": "© swisstopo (swissTLMRegio)",
+   "status": "ok"
+  },
+  {
+   "n": "4",
+   "layer": "Place names (local language), peaks",
+   "publisher": "swisstopo",
+   "dataset": "ch.swisstopo.swissnames3d item swissnames3d_2026",
+   "download": "CSV zip (points)",
+   "licence": "swisstopo OGD",
+   "credit": "© swisstopo (swissNAMES3D)",
+   "status": "ok"
+  },
+  {
+   "n": "5",
+   "layer": "Population per hectare and per Gemeinde (31 Dec 2025)",
+   "publisher": "BFS / FSO",
+   "dataset": "ch.bfs.statistik-bevoelkerung_haushalte item _2025",
+   "download": "_ha_2056.parquet, _gmde_2056.parquet",
+   "licence": "terms_by",
+   "credit": "Source: Federal Statistical Office (FSO), STATPOP 2025",
+   "status": "ok"
+  },
+  {
+   "n": "6",
+   "layer": "Land use per hectare (NOAS04, 17 classes); pass 2: ground colours of the relief and forest positions",
+   "publisher": "BFS / FSO",
+   "dataset": "ch.bfs.arealstatistik item arealstatistik-zeitreihe",
+   "download": "CSV zip (4.13 M hectare points)",
+   "licence": "terms_by_ask",
+   "credit": "Source: Federal Statistical Office (FSO), Arealstatistik",
+   "status": "ok"
+  },
+  {
+   "n": "7",
+   "layer": "Language region, typologies per Gemeinde",
+   "publisher": "BFS / FSO",
+   "dataset": "Gemeinden app API https://www.agvchapp.bfs.admin.ch/api/communes/levels?date=01-01-2026&format=csv",
+   "download": "CSV (SPRGEB2020, MONT2019, GDETYP2020_9, ...)",
+   "licence": "terms_by",
+   "credit": "Source: Federal Statistical Office (FSO), Swiss official commune register",
+   "status": "ok"
+  },
+  {
+   "n": "8",
+   "layer": "Jobs (employees, FTE, workplaces) per Gemeinde and sector",
+   "publisher": "BFS / FSO",
+   "dataset": "STATENT PxWeb px-x-0602010000_102 (latest year in table: 2024)",
+   "download": "json-stat2 via PxWeb POST",
+   "licence": "terms_by",
+   "credit": "Source: Federal Statistical Office (FSO), STATENT",
+   "status": "ok"
+  },
+  {
+   "n": "9",
+   "layer": "Rail service: trains per day per station",
+   "publisher": "opentransportdata.swiss (SBB on behalf of FOT)",
+   "dataset": "Timetable 2026 GTFS, dataset timetable-2026-gtfs2020, newest file gtfs_fp2026_20261125.zip",
+   "download": "GTFS zip (needs browser User-Agent)",
+   "licence": "opentransportdata.swiss terms of use (§5.1: cite source) https://opentransportdata.swiss/en/terms-of-use/",
+   "credit": "Source: opentransportdata.swiss",
+   "status": "ok"
+  },
+  {
+   "n": "10",
+   "layer": "Rail passenger load per segment",
+   "publisher": "ARE",
+   "dataset": "ch.are.belastung-personenverkehr-bahn",
+   "download": "GPKG",
+   "licence": "terms_by",
+   "credit": "Source: Federal Office for Spatial Development ARE",
+   "status": "ok"
+  },
+  {
+   "n": "11",
+   "layer": "Hydropower plants (WASTA)",
+   "publisher": "BFE / SFOE",
+   "dataset": "ch.bfe.statistik-wasserkraftanlagen",
+   "download": "GPKG",
+   "licence": "terms_by",
+   "credit": "Source: Swiss Federal Office of Energy SFOE",
+   "status": "ok"
+  },
+  {
+   "n": "12",
+   "layer": "All electricity production plants (PV, wind, biomass, ...)",
+   "publisher": "BFE / SFOE",
+   "dataset": "ch.bfe.elektrizitaetsproduktionsanlagen",
+   "download": "CSV zip",
+   "licence": "terms_by",
+   "credit": "Source: Swiss Federal Office of Energy SFOE",
+   "status": "ok (only aggregated per hex; no addresses shipped)"
+  },
+  {
+   "n": "13",
+   "layer": "Nuclear power plants",
+   "publisher": "BFE / SFOE",
+   "dataset": "ch.bfe.kernkraftwerke",
+   "download": "GPKG",
+   "licence": "terms_by",
+   "credit": "Source: Swiss Federal Office of Energy SFOE",
+   "status": "ok"
+  },
+  {
+   "n": "14",
+   "layer": "Climate normals 1991–2020 (temperature, precipitation, relative sunshine)",
+   "publisher": "MeteoSwiss",
+   "dataset": "ch.meteoschweiz.ogd-climate-normals-grid assets tnormy9120, rnormy9120, snormy9120 (1 km LV95 GeoTIFF)",
+   "download": "GeoTIFF",
+   "licence": "CC BY 4.0",
+   "credit": "Source: MeteoSwiss",
+   "status": "ok"
+  },
+  {
+   "n": "15",
+   "layer": "Cableways with a federal licence",
+   "publisher": "BAV / FOT",
+   "dataset": "ch.bav.seilbahnen-bundeskonzession (DE)",
+   "download": "GPKG",
+   "licence": "terms_by",
+   "credit": "Source: Federal Office of Transport FOT",
+   "status": "ok"
+  },
+  {
+   "n": "16",
+   "layer": "Ski lifts / winter cableways",
+   "publisher": "swisstopo",
+   "dataset": "ch.swisstopo.bahnen-winter",
+   "download": "GPKG",
+   "licence": "swisstopo OGD",
+   "credit": "© swisstopo",
+   "status": "ok"
+  },
+  {
+   "n": "17",
+   "layer": "UNESCO World Cultural Heritage",
+   "publisher": "BAK / FOC",
+   "dataset": "ch.bak.schutzgebiete-unesco_weltkulturerbe",
+   "download": "GPKG",
+   "licence": "terms_by_ask",
+   "credit": "Source: Federal Office of Culture FOC",
+   "status": "ok"
+  },
+  {
+   "n": "18",
+   "layer": "UNESCO World Natural Heritage",
+   "publisher": "BAFU / FOEN",
+   "dataset": "ch.bafu.unesco-weltnaturerbe",
+   "download": "SHP zip",
+   "licence": "terms_by",
+   "credit": "Source: Federal Office for the Environment FOEN",
+   "status": "ok"
+  },
+  {
+   "n": "19",
+   "layer": "Swiss National Park",
+   "publisher": "BAFU / FOEN",
+   "dataset": "ch.bafu.schutzgebiete-schweizerischer_nationalpark",
+   "download": "SHP zip (LV03, reprojected)",
+   "licence": "terms_by",
+   "credit": "Source: Federal Office for the Environment FOEN",
+   "status": "ok"
+  },
+  {
+   "n": "20",
+   "layer": "Landscapes and natural monuments of national importance (BLN)",
+   "publisher": "BAFU / FOEN",
+   "dataset": "ch.bafu.bundesinventare-bln",
+   "download": "SHP zip",
+   "licence": "terms_by",
+   "credit": "Source: Federal Office for the Environment FOEN",
+   "status": "ok"
+  },
+  {
+   "n": "21",
+   "layer": "Ibex colonies",
+   "publisher": "BAFU / FOEN",
+   "dataset": "ch.bafu.fauna-steinbockkolonien",
+   "download": "SHP zip",
+   "licence": "terms_by",
+   "credit": "Source: Federal Office for the Environment FOEN",
+   "status": "ok"
+  },
+  {
+   "n": "22",
+   "layer": "Cultural property of national importance (A objects)",
+   "publisher": "BABS / FOCP",
+   "dataset": "ch.babs.kulturgueter",
+   "download": "INTERLIS 2 .xtf (parsed as XML)",
+   "licence": "admin.ch terms https://www.admin.ch/gov/en/start/terms-and-conditions.html",
+   "credit": "Source: Federal Office for Civil Protection FOCP, KGS Inventory",
+   "status": "ok"
+  },
+  {
+   "n": "23",
+   "layer": "Climate suitability for agriculture",
+   "publisher": "BLW / FOAG",
+   "dataset": "ch.blw.klimaeignung-kulturland",
+   "download": "FileGDB zip",
+   "licence": "terms_by",
+   "credit": "Source: Federal Office for Agriculture FOAG",
+   "status": "ok"
+  },
+  {
+   "n": "24a",
+   "layer": "Upper timberline (modelled)",
+   "publisher": "BAFU / FOEN",
+   "dataset": "ch.bafu.wald-obere_waldgrenze",
+   "download": "GeoTIFF 25 m",
+   "licence": "terms_open",
+   "credit": "Source: Federal Office for the Environment FOEN",
+   "status": "dropped (see below)"
+  },
+  {
+   "n": "24b",
+   "layer": "Föhn frequency (% of hours per year)",
+   "publisher": "BAFU / FOEN",
+   "dataset": "ch.bafu.wald-foehnhaeufigkeit_jahr",
+   "download": "GeoTIFF 25 m",
+   "licence": "terms_open",
+   "credit": "Source: Federal Office for the Environment FOEN",
+   "status": "ok"
+  },
+  {
+   "n": "25",
+   "layer": "Gemeinde mergers 2024–2026 (to map STATENT 2024 and STATPOP 2025 Gemeinde numbers onto the 2026 boundaries)",
+   "publisher": "BFS / FSO",
+   "dataset": "Gemeinden app API https://www.agvchapp.bfs.admin.ch/api/communes/mutations?startPeriod=01-01-2024&endPeriod=01-01-2026",
+   "download": "CSV",
+   "licence": "terms_by",
+   "credit": "Source: Federal Statistical Office (FSO), Swiss official commune register",
+   "status": "ok"
+  },
+  {
+   "n": "26",
+   "layer": "Cantonal capitals (Hauptort)",
+   "publisher": "Wikidata",
+   "dataset": "SPARQL https://query.wikidata.org/sparql: canton (Q23058) → capital (P36) → BFS number (P771)",
+   "download": "CSV",
+   "licence": "CC0 1.0",
+   "credit": "Wikidata (CC0)",
+   "status": "ok; cross-checked against swissTLMRegio \"Regierungsstelle\" POIs (cantonal government buildings), which sit in the same Gemeinden. Appenzell Ausserrhoden has two (Herisau, Trogen); both are kept. Appenzell (AI) has no P771 on Wikidata and is matched by name."
+  },
+  {
+   "n": "27",
+   "layer": "3D buildings of the 10 largest cities (pass 2)",
+   "publisher": "swisstopo",
+   "dataset": "ch.swisstopo.swissbuildings3d_3_0 (swissBUILDINGS3D 3.0 Beta), tiles swissbuildings3d_3_0_<year>_<sheet>-<tile>",
+   "download": "87 tiles around the 10 largest cities, newest release of each tile: CityGML zip where offered (69 tiles, releases 2019-2025), FileGDB zip for older tiles that have no CityGML (18 tiles in Geneva and Lausanne, releases 2015/2020); 3.4 GB, fetched 28 Nov 2026",
+   "licence": "swisstopo OGD (the product page links the free-geodata terms of use https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices, checked 28 Nov 2026; the STAC license field says \"proprietary\", as for every swisstopo collection)",
+   "credit": "© swisstopo (swissBUILDINGS3D 3.0)",
+   "status": "ok (simplified, see below)"
+  },
+  {
+   "n": "28",
+   "layer": "Historic population per hectare 1990, 2000 (census) and 2010, 2015, 2020 (STATPOP), time slider",
+   "publisher": "BFS / FSO",
+   "dataset": "ch.bfs.statistik-bevoelkerung_haushalte items _1990, _2000 (_ha_21781.csv), _2010, _2015, _2020 (_ha_2056.parquet)",
+   "download": "CSV (LV03) / Parquet, fetched 28 Nov 2026",
+   "licence": "terms_by",
+   "credit": "Source: Federal Statistical Office (FSO), Federal Population Census 1990 / 2000 (GEOSTAT), STATPOP 2010-2020",
+   "status": "ok"
+  },
+  {
+   "n": "29",
+   "layer": "Population per Gemeinde 1850-2000 (federal censuses), time slider",
+   "publisher": "BFS / FSO",
+   "dataset": "PxWeb px-x-4004000000_101 (Gemeinde list of 5 Dec 2000)",
+   "download": "json-stat2 via POST, fetched 28 Nov 2026",
+   "licence": "terms_by",
+   "credit": "Source: FSO, Eidgenössische Volkszählung (1850-2000)",
+   "status": "ok (1850, 1900, 1950, 1970 used)"
+  },
+  {
+   "n": "30",
+   "layer": "Gemeinde correspondence 5 Dec 2000 -> 1 Jan 2026 (mergers and splits, without territory exchanges) and Gemeinde mutations 12 Sep 1848 -> 5 Dec 2000, snapshot 5 Dec 2000",
+   "publisher": "BFS / FSO",
+   "dataset": "Gemeinden app API https://www.agvchapp.bfs.admin.ch/api/communes/correspondances?startPeriod=05-12-2000&endPeriod=01-01-2026, .../api/communes/mutations?startPeriod=12-09-1848&endPeriod=05-12-2000, .../api/communes/snapshot?date=05-12-2000",
+   "download": "CSV, fetched 28 Nov 2026",
+   "licence": "terms_by",
+   "credit": "Source: FSO, Swiss official commune register",
+   "status": "ok"
+  },
+  {
+   "n": "31",
+   "layer": "Rail timetables 2020 and 2022 (archived GTFS, 'GTFS 2020' format), time slider",
+   "publisher": "opentransportdata.swiss",
+   "dataset": "archive.opentransportdata.swiss GTFS_FP2020_2020-09-02.zip, GTFS_FP2022_2022-03-02_09-15.zip",
+   "download": "GTFS zip, fetched 28 Nov 2026",
+   "licence": "opentransportdata.swiss terms of use (§5.1 cite source)",
+   "credit": "Source: opentransportdata.swiss",
+   "status": "ok (2017/2019 fetched and rejected: not comparable, see below)"
+  },
+  {
+   "n": "32",
+   "layer": "Swiss Glacier Inventories 1850, ~1931, 1973, ~2016, ~2023, time slider",
+   "publisher": "GLAMOS (ETH Zurich, Univ. Fribourg, Univ. Zurich)",
+   "dataset": "DOIs 10.18750/inventory.sgi1850.r1992, .sgi1931.r2022, .sgi1973.r1976, .sgi2016.r2020, .sgi2023.r2026 (doi.glamos.ch/data/inventory/.zip)",
+   "download": "Shapefile zips, fetched 28 Nov 2026",
+   "licence": "CC BY 4.0 (dataset DOI pages, DataCite, GLAMOS data policy; note: the glamos.ch imprint says \"scientific and non-commercial use\" - fine for this non-commercial map, confirm with GLAMOS before any commercial use)",
+   "credit": "Data source: Glacier Monitoring Switzerland (GLAMOS), Swiss Glacier Inventory <year>",
+   "status": "ok"
+  },
+  {
+   "n": "33",
+   "layer": "Snow-depth climatology 1991-2020 (1 km, daily median and 5/95 % quantiles), seasonal snow",
+   "publisher": "WSL Institute for Snow and Avalanche Research SLF (EnviDat)",
+   "dataset": "Richter & Marty, gridded snow depth for Switzerland, doi:10.16904/envidat.759; one member data_reference/hs_reference_1991_2020.nc range-read from https://zhw-b.s3.cloud.switch.ch/envicloud/doi/envidat.759/data.zip",
+   "download": "netCDF (861 MB inflated, in data/raw only), fetched 28 Nov 2026",
+   "licence": "CC BY 4.0",
+   "credit": "Data: SLF, EnviDat doi:10.16904/envidat.759 (CC BY 4.0)",
+   "status": "ok"
+  },
+  {
+   "n": "34",
+   "layer": "Population per Gemeinde 31 Dec 2020 (STATPOP), canton and Gemeinde cards (change 2020-2025)",
+   "publisher": "BFS / FSO",
+   "dataset": "ch.bfs.statistik-bevoelkerung_haushalte item _2020 (_gmde_2056.parquet)",
+   "download": "Parquet, fetched 28 Nov 2026",
+   "licence": "terms_by",
+   "credit": "Source: Federal Statistical Office (FSO), STATPOP 2020",
+   "status": "ok (8,670,300 residents, all mapped onto the 2026 Gemeinden)"
+  },
+  {
+   "n": "35",
+   "layer": "Gemeinde correspondence 31 Dec 2020 -> 1 Jan 2026 (mergers, without territory exchanges), canton and Gemeinde cards",
+   "publisher": "BFS / FSO",
+   "dataset": "Gemeinden app API https://www.agvchapp.bfs.admin.ch/api/communes/correspondances?startPeriod=31-12-2020&endPeriod=01-01-2026&includeTerritoryExchange=false&format=csv",
+   "download": "CSV, fetched 28 Nov 2026",
+   "licence": "terms_by",
+   "credit": "Source: FSO, Swiss official commune register",
+   "status": "ok"
+  },
+  {
+   "n": "36",
+   "layer": "2 m relief of the high Alps when zoomed in (pass 3 step 5)",
+   "publisher": "swisstopo",
+   "dataset": "ch.swisstopo.swissalti3d (swissALTI3D, 2 m grid, newest release of each 1 km tile; 16,606 tiles where the swissALTIRegio maximum (50 m grid, the tile's border samples included) is >= 2,000 m or the tile holds >= 600 m of relief; releases 2021-2026), Cloud Optimized GeoTIFF swissalti3d_<year>_<E>-<N>_2_2056_5728.tif",
+   "download": "not downloaded: the browser range-reads the tiles from data.geo.admin.ch (CORS allowed, checked 28 Nov 2026) only when the camera is closer than 15 km (phones 9 km); only the tile list (public/terrain/alti3d.json, 150 kB) is in the repo",
+   "licence": "swisstopo OGD",
+   "credit": "© swisstopo (swissALTI3D)",
+   "status": "ok"
+  }
+ ],
+ "almanac": {
+  "licences": [
+   {
+    "key": "swisstopo OGD",
+    "text": "free use incl. commercial; source reference mandatory (\"© swisstopo\"). https://www.swisstopo.admin.ch/ogd-conditions",
+    "url": "https://www.swisstopo.admin.ch/ogd-conditions"
+   },
+   {
+    "key": "terms_by",
+    "text": "opendata.swiss \"Open use. Must provide the source.\" https://opendata.swiss/en/terms-of-use/#terms_by",
+    "url": "https://opendata.swiss/en/terms-of-use/#terms_by"
+   },
+   {
+    "key": "terms_by_ask",
+    "text": "\"Open use. Must provide the source. Use for commercial purposes requires permission of the data owner.\" https://opendata.swiss/en/terms-of-use/#terms_by_ask. This project is non-commercial.",
+    "url": "https://opendata.swiss/en/terms-of-use/#terms_by_ask"
+   },
+   {
+    "key": "terms_open",
+    "text": "\"Open use.\" https://opendata.swiss/en/terms-of-use/#terms_open",
+    "url": "https://opendata.swiss/en/terms-of-use/#terms_open"
+   },
+   {
+    "key": "CC BY 4.0",
+    "text": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "notes": [
+   {
+    "title": "Dropped / degraded layers",
+    "level": 2,
+    "md": "None of the 24 downloads failed (see `data/sources_manifest.json`). Degradations made during\nprocessing are listed here as they happen:\n\n- **Elevation** is read at 100 m instead of 10 m (averaged). Enough for 2 km hexes.\n- **Upper timberline (24a): dropped.** The GeoTIFF holds class codes 1–5 and neither the file nor the\n  geo.admin legend text says what each code means. Guessing would break invent=NO, so it is not used.\n- **UNESCO cultural heritage**: the 62 buffer-zone polygons are excluded. Only the 71 World Heritage\n  property polygons count as wonders (the Rhaetian Railway buffer zone alone is 109,000 ha).\n- **Electricity plants**: 2,574 of 345,190 plants (2.29 GW, including Limmern/Linthal 1.5 GW) have no\n  coordinates. 2,541 of them are placed on the main hex of the Gemeinde (or swissNAMES3D place) named in\n  their own `Municipality` field, in the same canton. The rest (2.9 MW) stay unlocated; they are still\n  counted in the canton totals, which use the plant's `Canton` field.\n- **Population per hex** sums the STATPOP hectare cells. The FSO publishes hectare values of 1–2 as 3\n  (data protection), so the hex sum (9,200,103) is 0.8% above the official total (9,127,125). Canton and\n  city populations use the exact Gemeinde totals.\n- **Jobs per hex are modelled**: STATENT gives jobs per Gemeinde. Each Gemeinde's jobs are spread over its\n  hexes by resident share (or by area when it has no residents). Canton and Gemeinde job totals are exact.\n- **Rail trains/day** come from one weekday of GTFS (Wednesday 2 Dec 2026). Each consecutive stop pair of\n  every rail trip is routed along the swissTLMRegio track graph (hex level). Trips per day per track edge are\n  therefore counts of trains that pass. Stop pairs abroad or across the border are ignored.\n- **Arealstatistik**: the 2020/25 survey (AS25) covers 1.11 M of 4.13 M hectares so far; for the\n  rest the 2013/18 survey (AS18) is used. Each hex records which share is AS25."
+   },
+   {
+    "title": "Pass 2: 3D relief and real geography (28 Nov 2026)",
+    "level": 2,
+    "md": "Pass 2 adds one new source (#27, swissBUILDINGS3D 3.0) and uses three existing ones in new ways. Everything is built by\n`pipeline/build_terrain.py`, `pipeline/build_geo.py` and `pipeline/build_buildings.py`. Here is what is approximate or simplified:\n\n- **Relief** (#1): the 50 m swissALTIRegio grid is cut into a 5-level tile pyramid (50, 100, 200, 400, 800 m; 2,152 tiles,\n  39 MB, heights in 0.5 m steps). Coarser levels are box-filtered from the 50 m grid. Each tile stores its maximum error against\n  the 50 m grid, and the viewer uses that error to pick the level. 50 m tiles exist only within 4 km of Switzerland,\n  coarser ones up to 20 km beyond the border (faded out). The 50 m averages smooth summits (Matterhorn 4,453 m, true\n  4,478 m; over the named summits a median 16.5 m low in the tiles, far more on the coarse levels). So the tiles put the\n  published height of every named swissNAMES3D summit (#4) back, on ONE vertex per level:\n  - 50 m: the grid's own highest vertex within 100 m of the summit point, only upwards, at most 80 m (5,066 vertices);\n  - coarser levels: the vertex nearest that summit.\n\n  Every other vertex keeps its box mean: on each level only summit vertices differ, at most one per summit, none lowered.\n  On the coarser levels the overview is therefore partly an upper envelope, by design. Summits keep their published\n  height on every level, at the cost of single-vertex peaks above their neighbours. Each such peak also sits on the\n  vertex nearest the summit, up to 0.71 × the vertex spacing away from it. Measured 28 Nov 2026 (`pipeline/check_peaks.py`\n  prints this table and fails beyond the bounds, the measured maxima rounded up):\n\n  | Level | Summit vertices raised | Raise over the box mean, median / p99 / max | Max distance from the summit's 50 m vertex | Height above the highest of the 8 neighbours, median / max | Check bound: raise / above neighbours |\n  |---|---|---|---|---|---|\n  | 50 m | 5,066 | 16 / 42 / 69 m (over the 50 m grid) | (the summit vertex itself; ≤ 180 m from the name point) | 22 / 86 m | 80 m / 90 m |\n  | 100 m | 5,044 | 50 / 129 / 210 m | 71 m | 47 / 133 m | 210 m / 140 m |\n  | 200 m | 5,021 | 82 / 196 / 370 m | 141 m | 74 / 208 m | 380 m / 210 m |\n  | 400 m | 4,943 | 139 / 313 / 442 m | 283 m | 60 / 409 m | 450 m / 410 m |\n  | 800 m | 4,468 | 224 / 492 / 706 m | 566 m | −44 / 698 m | 710 m / 700 m |\n\n  Mont Blanc has no swissNAMES3D summit point (France): 4,791 m (true 4,806 m). The vertical exaggeration (default ×2)\n  is a display setting.\n- **Ground colours** (#6, #3): one 100 m land-cover raster. Inside Switzerland it uses the Arealstatistik 17 classes (latest\n  survey per hectare). Abroad it uses swissTLMRegio land-cover polygons; land with no polygon there is drawn as neutral open land.\n  Glaciers come from the 2026 swissTLMRegio glacier polygons, because the Arealstatistik surveys date from 2013–2025. Hectares surveyed\n  as glacier that are no longer in the glacier layer are drawn as bare land. The colours per class are a style choice.\n- **Lakes** (#3): 974 swissTLMRegio lake polygons, simplified to 15 m. A lake with a swissNAMES3D name point takes that\n  point's height, its published water level (640 polygons; as the relief's lake levels below). Any other lake's level is\n  the median of the 50 m DEM inside it, since the DEM holds the water surface there.\n- **Rivers, roads** (#3): rivers are swissTLMRegio classes 4–7 (the larger rivers). Roads are motorways, expressways and main\n  roads only; phones show motorways and expressways only. All lines are densified to 100 m and draped on the 50 m DEM.\n  Rivers, roads and rail are kept up to 6 km beyond the border, lakes up to 15 km.\n- **Rail track** (#3, #9): the real swissTLMRegio track geometry. Trains/day on it are mapped back from the hex-level GTFS routing\n  of phase 3: each 100 m piece takes the count of the hex edge it crosses, and pieces inside one hex take the nearest crossing on the\n  same line. Where two lines share a corridor of hexes, both show the combined count (same limitation as before).\n  Track abroad is drawn thin and grey, because trains there are not counted.\n- **Forests** (#6, #3): tree clusters stand on forest hectares (Arealstatistik classes 10–12 inside Switzerland, swissTLMRegio\n  forest abroad). Their positions come from the data; their shapes, sizes, colours and the jitter inside a hectare are symbolic.\n  Density is thinned to a hard cap (50,000 instances on desktop, 10,000 on phones) in a window around the view, so a \"tree\" can\n  stand for 1–4 per hectare up close and for one hectare further out.\n- **Buildings** (#27): the 10 largest cities by population, within a 2.0–3.2 km circle around the city's main hex: 105,662\n  buildings, 2.9 MB.\n  - Each building is simplified to a flat-roofed prism. The footprint is the union of its ground surfaces, simplified to 0.5 m.\n    The height is the area-weighted mean height of its roof surfaces above its lowest ground point.\n  - The base sits on the 50 m relief, and walls continue 15 m below it to hide small mismatches with the smoothed terrain.\n    Building heights are true metres, not exaggerated.\n  - Geneva and Lausanne only have older FileGDB tiles (2015/2020 releases). Their TIN footprint and roof layers were converted with\n    GDAL's ogr2ogr, and roofs are joined to footprints by UUID, or else spatially. 1,488 of 45,962 footprints there (3.2 %)\n    have no roof surface and are dropped.\n- **Hex layers** are drawn over the relief as a colour overlay (Terrain layer 28 % opacity, data layers 72 %, adjustable),\n  with hex edges, borders and outlines drawn on the surface by the shader. The hex values themselves are unchanged from phase 3."
+   },
+   {
+    "title": "Pass 3 steps (28 Nov 2026)",
+    "level": 2,
+    "md": ""
+   },
+   {
+    "title": "Step 1 — camera tours",
+    "level": 3,
+    "md": "No new source. `pipeline/build_tours.py` uses:\n- **swissNAMES3D** (#4): town (Ort) and pass points, and lake label points (See) with the water level.\n- **swissTLMRegio** lakes (#3): only to keep each lake stop on the water.\n- **Hex language regions** (#7, via `hexes.json`): the Röstigraben path. The path is the mean of the de|fr hex-edge midpoints in 6 km\n  bands, north to south, with a 3-band moving average."
+   },
+   {
+    "title": "Step 2 — time slider (real historic data only)",
+    "level": 3,
+    "md": "Built by `pipeline/build_history.py` -> `public/data/history.json` (0.5 MB) and `public/terrain/glacier-years.bin` (0.1 MB).\nNothing is interpolated between years; a year without a source is shown blank, with its reason in the UI.\n\n| Theme | Years with data | Unit / method | Blank years and why |\n|---|---|---|---|\n| Population | hectare: 1990, 2000 (federal census, residents at their economic residence), 2010, 2015, 2020, 2025 (STATPOP hectare data, 31 Dec); per Gemeinde: 1850, 1900, 1950, 1970 (federal census) | residents per km². Hectare years: the hex's own residents; the 1990 file also covers Liechtenstein, whose 28,827 residents are dropped. Census years: the density of a unit of today's Gemeinden. The census Gemeinde list of 2000 is mapped to 2026 with #30 (mergers and splits only; Gemeinden that only exchanged territory keep their own figure). A Gemeinde created after the census ('...' in the table) is joined to the Gemeinde it was then part of, found in the BFS mutation register (#30); that Gemeinde's figure includes it. Blank: 6 Gemeinden in 1850 (Gonten, Rüte, Schlatt-Haslen, Orges, Onex, Confignon: no figure and no later creation in the register), none in 1900, 1950, 1970 | 1931, 1973, 2016, 2022, 2023, 2026: no population file for that year in this build (STATPOP exists for every year 2010-2025 and censuses every 10 years until 2000; they are not included). The definition changes in 2010 (census: economic residence; STATPOP: its own hectare count), the UI says so. The STATPOP hectare totals (BBTOT) are about 0.8 % above the FSO's published permanent resident population (2020: 8,742,213 vs 8,670,300), so they probably also count non-permanent residents; the UI calls them \"residents\", not \"permanent residents\" |\n| Rail | 2020, 2022 (archived GTFS in the GTFS 2020 format) and 2026 | trains on one weekday (2020-09-16, 2022-03-16, 2026-12-02), routed exactly like the 2026 layer on today's track (hex graph). Rail = route types 2 and 100-117 as in 2026, plus rack railways that the 2022 feed files as 1400 'CC'; funiculars stay out in every year. Stations take their 2026 position (UIC number), so a station lands in the same hex in every year. The Ceneri base tunnel (service from 13 Dec 2020) is removed from the graph for 2020 and not drawn; the Monte Ceneri summit line stays (166 trains in 2020). Re-routing 2026 reproduces all 3,058 edges. 2020 is during the COVID-19 pandemic | before 2020: the archive has GTFS from Dec 2016, but in an older format that is not comparable. Checked: the 2017 feed files many regional and narrow-gauge railways as route type 0 (e.g. Zermatt, LEB, BOB), and the 2019 snapshot lacks most Zürich S-Bahn trips (27 trips at Stadelhofen in the whole feed vs 3,207 in 2022). Both were fetched and rejected. 2021, 2023-2025: open timetables exist but are not routed in this build. Completeness check (`pipeline/check.py`): edges with at least 20 trains in two years but under 30 % of both in the third: 2020 37, 2022 14, 2026 56. Spot checks show works closures in that day's feed (e.g. 2020: Vendlincourt served by 46 replacement-bus trips, Läufelfingen 3 trains; 2022: Bulle-Broc during its gauge conversion; 2026: Tavannes-Moutier). They are the feed's real service that day, not filled |\n| Glaciers | 1850 (reconstruction from maps and moraines), ~1931 (mapped 1919-1947), 1973, ~2016 (2013-2018), ~2023 (2021-2024) | GLAMOS outlines rasterised to the 100 m land-cover grid, inside Switzerland only (glaciers abroad keep today's swissTLMRegio extent). Areas: 1,788 / 1,494 / 1,311 / 961 / 860 km² | 2010: the SGI2010 exists but used another method (961 km² in 2016 vs 944 km² in 2010 would show growth), so it is left out; other years: no inventory |"
+   },
+   {
+    "title": "Step 3 — real sun and seasonal snow (with polish items 3 and 6)",
+    "level": 3,
+    "md": "**Sun** (no data file): solar elevation and azimuth from the NOAA solar calculator equations (Meeus-based, about 0.01°;\nhttps://gml.noaa.gov/grad/solcalc/calcdetails.html). The date and time are Swiss local time; daylight saving follows the\nEU rule (last Sunday of March and October, 01:00 UTC). Places: Bern (46.948° N, 7.447° E), or the centre of the view,\nconverted from LV95 with swisstopo's approximate formulas (about 1 m). In the scene, the sun direction's height is\nmultiplied by the relief exaggeration, so shadows and the line between lit and unlit slopes fall where they would on the\nreal relief. Light colour and strength by sun elevation, and the sky colours, are display choices.\n\n**Snow** (source #33, `pipeline/build_snow.py` -> `public/terrain/snow/m01.bin` … `m12.bin`, 15-99 kB each, loaded for the\nmonth shown, + `snow-months.json`):\n1. For each calendar month and 1 km cell: the mean over that month's days of the daily median snow depth, 1991-2020.\n2. A snowline for each month, on a 4 km grid of overlapping 12 × 12 km windows:\n   - a cell is \"snow\" when its monthly depth is ≥ 5.0 cm (unrounded). This threshold is our method rule, not part of the\n     data, and the UI says so;\n   - its elevation is the mean of swissALTIRegio 50 m inside it;\n   - the snowline is the elevation that separates snow cells from snow-free cells with the fewest misclassified cells;\n     among equally good splits, the middle one is taken;\n   - a window whose best split is \"no cell is snow\" has no snowline; a window where every cell has snow gets a line\n     100 m below its lowest cell.\n3. Median snowline over the windows: Jan 761 m, Mar 984 m, May 1,706 m, Jul 2,618 m, Sep 3,055 m, Nov 1,572 m.\n\nThe source is a modelled climatology: SPASS snow-depth analyses, not observed snow cover. The UI says \"modelled,\nSPASS-based\".\n\n4. Snow per 100 m cell (polish 2): computed here on the 50 m relief, so it is the same at every zoom level. Each 50 m\n   sample gets a cover of smoothstep(line − 60 m, line + 60 m, elevation) × (1 − smoothstep(40°, 60°, slope)). The samples\n   lie on the corners, edge middles and centre of each 100 m cell; the cell is snow when their mean, weighted 1-2-1 per\n   axis (centred on the cell), is ≥ 0.5. Before this, the viewer tested the relief as drawn: distant coarse\n   tiles average valleys and ridges, which put whole valleys above the line and showed a straight band where the tile\n   level changed.\n\nHow the viewer draws it:\n- The month's 100 m snow cells turn white, with bilinear soft edges.\n- There is less snow on slopes over 40° and none over 60°, because snow does not stay on rock faces. This display rule is\n  applied on the 50 m relief.\n- Snow is cut at the Swiss border, because the climatology has no values abroad.\n- Snow is on by default for the month of the chosen date (default: today). It is drawn on the Terrain layer only, because\n  on data layers it would change the colours the legend explains. It is hidden while the time slider shows glacier\n  inventories or a population year.\n\nGaps:\n- It is a typical month of 1991-2020, not a particular year or today's snow.\n- Peaks abroad are bare.\n- The snowline is regional (about 12 km), so sunny and shady slopes at the same height get the same snow.\n- Lakes have no values.\n- Trees and buildings get no snow.\n\n**Sky and distance haze** (polish item 3): this is a display element, not data. A sky dome goes from haze at the horizon\nto the zenith colour; below the horizon it blends from haze into the dark map ground. Fog uses the haze colour, so distant\nrelief fades into the horizon. Terrain abroad fades into the same sky colour behind it (one shared colour function).\nWith the real sun, the sky colours follow its elevation: day, golden hour, civil twilight (down to -6°, shown as\n\"twilight\"), and night."
+   },
+   {
+    "title": "Search index additions (polish 1b)",
+    "level": 3,
+    "md": "`pipeline/build_names.py` -> `public/data/names.json` (58 kB), from source #4 (swissNAMES3D 2026) and swissTLMRegio lakes:\n- lake names: label points of OBJEKTART \"See\" that lie on a swissTLMRegio lake polygon, ranked by that polygon's area;\n- road passes: OBJEKTART \"Strassenpass\", with their height.\n\nCantons come from the hex grid (swissBOUNDARIES3D)."
+   },
+   {
+    "title": "Relief alignment (fixed 28 Nov 2026)",
+    "level": 3,
+    "md": "Until 28 Nov 2026 the 50 m relief grid and the 100 m hex grid were read through the source COG's overviews (40 m and\n80 m), with GDAL resampling them to 50 m and 100 m. Both came out shifted by about half an overview pixel: the 50 m\nheights sat 20 m east and 20 m south of the terrain, the 100 m heights about 35–40 m east and south. Everything built\nfrom them carried that offset: the relief tiles, hex elevation and slope, the lake levels, the snow cells, the draped\ngeography, the building bases and the tour heights.\n\n`pipeline/fetch.py` now reads the 10 m source at full resolution and averages it itself, with symmetric weights:\n- **50 m grid**: each vertex at a multiple of 50 m averages the 50 m square centred on it. In 10 m pixels, whose edges\n  lie on multiples of 10 m, that is four whole pixels plus half of the pixel on each side.\n- **100 m grid**: each hectare pixel is the mean of its 10 × 10 source pixels.\n\nEverything downstream was rebuilt from the new grids.\n\nChecked against swisstopo references that do not depend on swissALTIRegio (mean error = mean absolute height\ndifference at zero shift; best fit = the shift of the grid that matches the reference best):\n\n| Reference | Old 50 m grid | New 50 m grid |\n|---|---|---|\n| swisstopo height service (api3.geo.admin.ch), 320 points, half on slopes > 18° | mean error 10.3 m; best fit when shifted +17.5 m E, −22.5 m N | mean error 2.8 m; best fit at 0, 0 |\n| swissALTI3D 2 m, box-averaged onto the same 50 m cells, 6 areas of 3 × 3 km (Matterhorn, Zermatt, Eiger, Lauterbrunnen, Pilatus, Säntis) | mean error 15–23 m; best fit at +20 m E, −20 m N | mean error 0.1–0.3 m; best fit at 0, 0 |\n| swissNAMES3D summits: grid maximum within 120 m of the named point (about 4,900 summits) | mean offset +17.7 m E, −19.8 m N | mean offset −0.2 m E, −1.9 m N (median 0, 0) |\n| 100 m grid vs swissALTI3D hectare means (5,400 hectares) | mean error 28 m; best fit at +35 m E, −35 m N | mean error 0.09 m; best fit at 0, 0 |\n\nThe shift search ran in 2.5 m steps (5 m for the 100 m grid and the summits). `pipeline/check_relief.py` repeats all\nfour tests; it exits with an error when a best fit is more than one step from (0, 0).\n\nThe 50 m mean is now centred exactly, and that flattens sharp summits a little more than the shifted read did: the\nMatterhorn's 50 m maximum is 4,453 m, against 4,477 m before (true 4,478 m). The Dufourspitze is unchanged (4,611 m).\nThe relief tiles put the published summit heights back on top (see Pass 2, Relief).\n\nThe independent review of the fix found a second, older offset of the same kind. The 50 m samples lie ON multiples of\n50 m: on the corners, edge middles and centre of every 100 m land-cover cell. But the snow cells, the lake levels and the\nswissALTI3D region rule treated them as if centred at +25 m, so each 100 m cell (and each 1 km window) was judged 25 m\nwest and north of its centre. All three now use the samples symmetrically:\n- snow: the cell mean of its 3 × 3 samples, weighted 1-2-1 per axis;\n- lake levels: the samples inside the lake;\n- region rule: the 1 km window with its border samples.\n\nEvery builder (and `check_raw.py`) opens the grids through `pipeline/dem.py`, which refuses a grid without the tag of the\nfull-resolution read. `check_relief.py` measures any grid it is given and warns when the tag is missing."
+   },
+   {
+    "title": "Lake levels (polish 8)",
+    "level": 3,
+    "md": "`pipeline/build_lakelevels.py` -> `public/terrain/lakelevels.bin` (90 kB), from the land cover (#6 Arealstatistik /\nswissTLMRegio lake classes) and swissALTIRegio:\n- each connected group of lake cells (4-neighbourhood: lakes touching only at a corner stay apart) is one lake;\n- its level is the flat water surface of the 50 m heights inside it (the samples at its cell centres, and on the edges\n  and corners between its own cells): the most frequent 0.5 m height when at least a fifth\n  of the samples share it, else the median (polish 8 review; before: the 10th percentile, which sank some lakes tens of\n  metres).\n\nA named lake takes its published water level instead: the swissNAMES3D height at its name point (public/data/names.json,\nrounded to 1 m). The 50 m estimate cannot resolve small lakes: a 50 m sample averages a square that is mostly shore, so\ntheir median climbs the banks (55 of 672 named lakes were more than 2 m above their published level, 18 more than 5 m).\nEach cell of a group takes the level of its nearest name point in that group. A cell whose centre sample lies more than\n5 m below that level belongs to another, lower lake in the same group and keeps the 50 m estimate. Two lakes at\ndifferent levels can touch through a narrow chain of lake cells and form one group (Lai Sura, 2,627 m, beside a lake at\n2,613 m).\n\nA lake cell whose own nine 50 m samples all lie more than 2 m above its level keeps the lowest of them as its level\n(699 of 296,710 lake cells). That only ever raises a level; flat lakes are unchanged.\n\n`pipeline/check_lakes.py` guards this. Against the swissNAMES3D heights of the 672 named lakes whose name point lies on a\nlake cell: none is more than 1 m below its published level, and 3 are more than 2 m above. They are three small lakes\nwhose name point's cell has no 50 m sample within 2 m of the water, so the cell keeps its lowest sample: Mittlers\nSeewji +3.3 m, Lai la Scotga +2.8 m, Lac des Faverges +2.5 m. Where the 50 m relief does hold a flat water surface,\nit agrees with the published level: all 106 named lakes of 1 km² or more within 1.5 m. Before this (28 Nov 2026,\nrelief aligned): 55 lakes more than 2 m off, 18 more than 5 m. Before the relief alignment fix: Lej da l'Isla −17.7 m,\n62 more than 5 m off.\n\nThe viewer lowers relief samples near a lake to that level only when they are within 20 m above it. Higher samples are shore\nland that a 100 m cell happens to cover: they keep their height, and the water fades out toward them, so cliffs and the\nlines on them stay. It never invents a level: a lake without DEM data is left out.\n\nThe same script writes `public/terrain/lakesd.bin` (393 kB): the signed distance from every 100 m cell to the shore of\nthose lake cells (exact Euclidean distance transform, 1/16 cell steps). The viewer draws the water edge where it is 0 and\ntints water slightly lighter near the shore. That tint is a display choice, not bathymetry. Lakes get no snow: the snow\nclimatology has no values on water. In glacier years, cells under that inventory's ice show ice, not water."
+   },
+   {
+    "title": "Map lenses (Europeciv brief (c) 1)",
+    "level": 3,
+    "md": "New lenses, all from sources already in the table:\n- **Population growth 2020–2025** (#28 STATPOP 2020, #5 STATPOP 2025): the change in residents on the same hectares,\n  summed per hex.\n  - Method rule: it is shown only where at least 100 people lived in the hex in 2020. The FSO publishes hectare values of\n    1–2 as 3, so small counts would give noise.\n  - National change: the legend gives the official STATPOP totals (+5.3 %, 8,670,300 → 9,127,125, from cards.json) and\n    the change on the hectares shown (+5.2 %, 8,742,213 → 9,200,103; cells of 1–2 people are published as 3).\n- **Forest, farmland, vineyards** (#6 Arealstatistik, latest survey per hectare: AS25 2020/25 where surveyed, else AS18\n  2013/18): the share of the hex's hectares.\n  - Forest = NOAS04 classes 10–12: base categories 50–56 forest (incl. damaged forest and afforestation), 57 brush forest,\n    58 groves and hedges, 59–60 clusters of trees. The names come from the official layer.\n  - Farmland = classes 7–8: arable land, meadows and home pastures. Alpine pastures, orchards and vineyards are not\n    included.\n  - Vineyards = base category 39 \"Rebbauflächen / Vineyards\" (new hex column `lu_vineyard`, 15,544 hectares).\n    - The code comes from the official layer `ch.bfs.arealstatistik` on api3.geo.admin.ch (find service on\n      `desc_as_72_de`, 28 Nov 2026), not a guess.\n    - The 17-class group 6 also holds orchards and horticulture, so it is not used for this lens.\n- **Vintage** shown in each legend, from this file:\n  - STATPOP 31 Dec 2025 (hectares);\n  - STATENT 2024;\n  - SPRGEB2020 on the Gemeinden of 1 Jan 2026;\n  - climate normals 1991–2020;\n  - swissBOUNDARIES3D 2026-01;\n  - the SFOE plant registers and the federal inventories as fetched on 27 Nov 2026 (`data/raw` file dates). These are\n    live registers with no data year of their own.\n- **Not available**: income, education (degrees) and GDP. There is no official open per-hectare or per-Gemeinde series\n  in this table, so there are no lenses for them."
+   },
+   {
+    "title": "Canton and Gemeinde cards (Europeciv brief (c) 2)",
+    "level": 3,
+    "md": "`pipeline/build_cards.py` -> `public/data/cards.json` (441 kB, loaded when a card is first opened):\n- Per 2026 Gemeinde (2,110) and canton:\n  - official name and area (#2 swissBOUNDARIES3D 2026-01, `gem_flaeche`, `kantonsflaeche`, lake area separately);\n  - residents 2025 (#5) and 2020 (#34, summed onto the 2026 Gemeinden with #35; a 2020 Gemeinde split between several\n    2026 Gemeinden would get no value; there is none in this period);\n  - jobs 2024 (#8);\n  - language region (#7);\n  - land use of the hectares whose sample point lies inside the boundary (#6, latest survey per hectare: 2020/25 where\n    surveyed, else 2013/18): the NOAS04 4 main domains, vineyards (base category 39) and water (17-class 13–14);\n  - canton land use is counted over the whole canton polygon, including lake parts and Kommunanzen that belong to no\n    Gemeinde;\n  - land area for densities = hectares that are not water. The official lake area (`see_flaeche`) is 0 for many\n    Gemeinden with lakes, so it is not used.\n- Checks:\n  - 2020: 8,670,300 residents, all on 2026 Gemeinden.\n  - 2025: 9,127,125.\n  - Every one of the 4,129,072 hectares lies in a canton; 4,084,047 lie in a Gemeinde. The rest are lake parts and\n    Kommunanzen outside any Gemeinde.\n  - National land use: settlement 8.0 %, agriculture 35.1 %, wooded 31.8 %, unproductive 25.1 % (water 4.3 %).\n  - Thurgau: agriculture 50.8 % including its part of the Bodensee.\n- The viewer ranks every canton (of 26) and Gemeinde (of 2,110) per figure, ties sharing a rank. The Swiss value is the\n  national rate or share; for counts it is the average over the units shown (marked Ø). Density is per km² of land (not\n  water). Jobs per 100 residents divides STATENT 2024 jobs by STATPOP 2025 residents (the label says so).\n- **Not shown**: GDP, income and \"gold\"/yields. They are not among this map's sources, so they are omitted, not\n  estimated."
+   },
+   {
+    "title": "Timeline (Europeciv brief (c) 3)",
+    "level": 3,
+    "md": "- Census years per Gemeinde (1850–1970) are drawn on each hex's main land Gemeinde (new hex column `gem_land`: lake areas\n  without a Gemeinde, codes 9000+, are left out). Shore hexes that are mostly lake thus belong to their town. 2 populated\n  hexes remain without a figure, one of them open water.\n- Play steps only through the years with data. The step from 1970 (per Gemeinde) to 1990 (per hectare) is a change of\n  method, not of population: the legend's vintage line names it, and Play pauses longer there."
+   },
+   {
+    "title": "swissALTI3D 2 m in the high Alps (pass 3 step 5)",
+    "level": 3,
+    "md": "`pipeline/build_alti3d.py` -> `public/terrain/alti3d.json` lists the high Alps: every 1 km tile in Switzerland whose 50 m\nswissALTIRegio maximum is ≥ 2,000 m, or which holds ≥ 600 m of relief within its square (steep valleys such as\nLauterbrunnen). The newest swissALTI3D release of each tile was looked up in the swisstopo STAC API.\n\nThe viewer:\n- range-reads the Cloud Optimized GeoTIFFs straight from data.geo.admin.ch, only when the camera is closer than 15 km\n  (phones 9 km), and not while a tour or a fly-to moves the camera;\n- loads the 3 × 3 tiles around the view centre, the centre first:\n  - desktop: the centre tile at the full 2 m, the 8 around it at 4 m from the files' 4 m overview;\n  - phones: 12 m from the 4 m overview;\n- hides the 50 m relief under each loaded tile, in the colour and the shadow pass;\n- puts the tile edges on the 1 km border, and closes the step to the 50 m relief beside them with a skirt;\n- applies the polish 8 shore rule to the 2 m tiles as well (water is not drawn up shore cliffs);\n- fills no-data samples from the 50 m relief. None were found: the region's files cover their whole square, also abroad.\n\nNo raster goes into git or `public/`.\n\nHonest gaps:\n- Trees, labels and picking use the 50 m relief. Up close on the 2 m tiles the 50 m surface differs from the 2 m one by\n  a median of 2–3 m and a 95th percentile of 10–20 m. On the steepest faces it can be up to about 160 m (Matterhorn,\n  Eiger). All of this is doubled by the display exaggeration. Before the relief alignment fix the median was 12–15 m.\n- Snow cells are 100 m. The surface itself removes snow on faces steeper than 60° (less from 40°), so the 2 m faces stay\n  bare as the note says."
+   },
+   {
+    "title": "Fine hex grid (pass 3 step 6)",
+    "level": 3,
+    "md": "`pipeline/build_hexes.py --hex 500 --fine` -> `public/fine/` (index.json + 146 gzip tiles of 20 km, 3.2 MB). It\ncomputes 39 of the 2 km grid's per-hex values again, plus the 2020 residents, on a ~500 m grid (192,676 hexes), from\nthe same sources\n(#1, #3, #5, #6, #7, #8, #14, #23, and #28 for the 2020 residents) at 100 m: about 21 cells per hex. That includes\nthe relief, land cover, Arealstatistik shares, residents 2020 and 2025, canton, Gemeinde, language and terrain class.\n\nWhat the 500 m tiles do not show finer than the source:\n- **Climate** (temperature, precipitation, sunshine): the MeteoSwiss normals are a 1 km grid. A tile holds the 1 km\n  grid's value there, not a finer measurement. The card says \"1 km grid\" and the climate lenses stay on the 2 km hexes.\n- **Jobs**: STATENT is per Gemeinde, spread over the hectares by residents (as on the 2 km grid). At 500 m that model\n  would paint workplaces without residents as \"no jobs\", so the jobs lens stays on the 2 km hexes. The card marks the\n  value as modelled.\n- **Not on the fine grid at all**: the 2 km grid's other 22 columns, all points and networks:\n  - places and cities, peaks;\n  - rail, stations and trains;\n  - power plants by type, solar roofs, cableways and ski lifts;\n  - the wonders (UNESCO, BLN, national parks, cultural property, ibex colonies).\n\n  The time slider's years (1850–2025, `history.json`) are not on it either. Those lenses stay on the 2 km grid when\n  zoomed in. Nothing is stretched or made up for them.\n\nThe growth lens runs on the 500 m tiles from their own STATPOP 2020 and 2025 hectares (tiles under 100 residents in 2020\nare greyed, as on 2 km).\n\nThe board-tile bevel and patterns are a display choice drawn from each tile's terrain class; they are not data."
+   }
+  ]
+ },
+ "sourceFiles": {
+  "agri": [
+   {
+    "url": "https://data.geo.admin.ch/ch.blw.klimaeignung-kulturland/klimaeignung-kulturland/klimaeignung-kulturland_2056.gdb.zip",
+    "file": "klimaeignung-kulturland.gdb.zip",
+    "sha256": "8cc6467bcc30b5e4588aecb829c959313298ae2ca0369f50e14fd51c191a2e89"
+   }
+  ],
+  "arealstatistik": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.arealstatistik/arealstatistik-zeitreihe/arealstatistik-zeitreihe_2056.csv.zip",
+    "file": "arealstatistik-zeitreihe.csv.zip",
+    "sha256": "a2a856ce4e40a930430f2426afa578c061d1ffbb95ba5988aaa225f4ddeb95c0"
+   }
+  ],
+  "bln": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bafu.bundesinventare-bln/bundesinventare-bln/bundesinventare-bln_2056.shp.zip",
+    "file": "bln.shp.zip",
+    "sha256": "83bf017d8019201a8ad2703c0e479bc5bf2ae8f44832a06af7a5edabcbd17f03"
+   }
+  ],
+  "boundaries": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip",
+    "file": "swissboundaries3d_2026-01.gpkg.zip",
+    "sha256": "68e922353c76fa5db3cef06a32f9711c0198faa6fbd2b5bcde9edc88b0f8999f"
+   }
+  ],
+  "buildings": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1047-32/swissbuildings3d_3_0_2021_1047-32_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1047-32_2056_5728.citygml.zip",
+    "sha256": "ec875c2edd80ac85d6b5fcd05f94bb097b8a19305c61c44227f465010b5ac150"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1047-34/swissbuildings3d_3_0_2024_1047-34_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1047-34_2056_5728.citygml.zip",
+    "sha256": "2d54a56732f4fd2e01f0f75dee6ef3d36932ba1d05085232939f269e9a8ddf0c"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1047-41/swissbuildings3d_3_0_2021_1047-41_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1047-41_2056_5728.citygml.zip",
+    "sha256": "64b02e8e6bdd675a1dae6a47ad4e6066c0d5bc51548409893f3853019eb81795"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1047-43/swissbuildings3d_3_0_2024_1047-43_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1047-43_2056_5728.citygml.zip",
+    "sha256": "dce717768cc6654f2375a61ecd9cdd9c914f77cf2e39c77b5dd3b233bfd28dbe"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1067-12/swissbuildings3d_3_0_2024_1067-12_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1067-12_2056_5728.citygml.zip",
+    "sha256": "f4cfde3a68dc42a6cacf60a608fe40bc679858c53b8c8e38551ac9393cb0deac"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1067-21/swissbuildings3d_3_0_2024_1067-21_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1067-21_2056_5728.citygml.zip",
+    "sha256": "0580971e7ed84775f862f974e6b0159081f630ba5dd47060e0ce0786e62ccbba"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-11/swissbuildings3d_3_0_2025_1072-11_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-11_2056_5728.citygml.zip",
+    "sha256": "5594fd194219083f1365c8cc0057c24d03d9b21db38846ef6742724a13488d64"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-12/swissbuildings3d_3_0_2025_1072-12_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-12_2056_5728.citygml.zip",
+    "sha256": "c03a4523cbdac3e16783a32f69091f317db77fd8060c291b9e28754246f31a76"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-13/swissbuildings3d_3_0_2025_1072-13_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-13_2056_5728.citygml.zip",
+    "sha256": "604f7e50a5b35a2e5c2411f77c77ef48cac5cfc589868ba37a27547e19fd4994"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-14/swissbuildings3d_3_0_2025_1072-14_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-14_2056_5728.citygml.zip",
+    "sha256": "35cc14261348a72a712d757bb0744b0f3e7023fb476671df2b5a58f5e4ecdf46"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-21/swissbuildings3d_3_0_2025_1072-21_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-21_2056_5728.citygml.zip",
+    "sha256": "ca9c41fc72c2d524268367940e3e5c51542589f32b4381b0370cbf8abb92e128"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-23/swissbuildings3d_3_0_2025_1072-23_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-23_2056_5728.citygml.zip",
+    "sha256": "80dd99ebfd3ee55f64e3cef0d904834c3f397161269510aa78c88d5fbe47934c"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-31/swissbuildings3d_3_0_2025_1072-31_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-31_2056_5728.citygml.zip",
+    "sha256": "64a38692ce2f10f1787f3cad236bb492661a0ea4be1ba597663a20131087f5e0"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-32/swissbuildings3d_3_0_2025_1072-32_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-32_2056_5728.citygml.zip",
+    "sha256": "d6822a189ec8c0e4ba97a1905d5ef2d30a67641e15f913c077b2deef40e59142"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-41/swissbuildings3d_3_0_2025_1072-41_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-41_2056_5728.citygml.zip",
+    "sha256": "a252f45fb83688858cf8167d4873402a58cebdd374771cdfbbd4126fe207bf8f"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1074-44/swissbuildings3d_3_0_2022_1074-44_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2022_1074-44_2056_5728.citygml.zip",
+    "sha256": "d419add557295c3e8d01777039fdede252d4fcceb66d8f3200f7d1bc0707581b"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1075-33/swissbuildings3d_3_0_2022_1075-33_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2022_1075-33_2056_5728.citygml.zip",
+    "sha256": "462ba725513e8e61e4a9f89812a603218929ac42d94bb9177083d50716ce3d46"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1075-34/swissbuildings3d_3_0_2022_1075-34_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2022_1075-34_2056_5728.citygml.zip",
+    "sha256": "51c1185a3de1e1328e3b6986e21f87164021a63aeb1912577d7d9cdb3f4d80b3"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-13/swissbuildings3d_3_0_2025_1091-13_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-13_2056_5728.citygml.zip",
+    "sha256": "92b7254a73f564a79e48adbb94d33f68a0924a3c5903b7da7fa9cd5838858422"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-14/swissbuildings3d_3_0_2025_1091-14_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-14_2056_5728.citygml.zip",
+    "sha256": "a0dc1e6914a8dc1a0148a312ff4f69f2533ac5c594079debf1f73521d61d3ddb"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-23/swissbuildings3d_3_0_2025_1091-23_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-23_2056_5728.citygml.zip",
+    "sha256": "3f476b03e87a311dc8dbb9b7e08ece450ce9af3616fa025aac97ae92b97ba3e9"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-31/swissbuildings3d_3_0_2025_1091-31_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-31_2056_5728.citygml.zip",
+    "sha256": "075226039e4120f85048e7443f19628bb1d55b60de2d90dfccdef8d18acffe57"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-32/swissbuildings3d_3_0_2025_1091-32_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-32_2056_5728.citygml.zip",
+    "sha256": "6667435bd1eeff548feca4391c8366ea5547333b1c0d339b54e5448e62e117bc"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-33/swissbuildings3d_3_0_2025_1091-33_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-33_2056_5728.citygml.zip",
+    "sha256": "cca6a204cca81edd86086936aef2b302a44fcfd95fa810cf0366e9e2eaf0aef4"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-34/swissbuildings3d_3_0_2025_1091-34_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-34_2056_5728.citygml.zip",
+    "sha256": "b9e6843350b464eaca01e40381575b89ce78be2825db207194c5aab2292f7a5f"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-41/swissbuildings3d_3_0_2025_1091-41_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-41_2056_5728.citygml.zip",
+    "sha256": "12bed8111be75f6008fbd3ea8aad7494c406acb1837710aee26f616fe5f63239"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-43/swissbuildings3d_3_0_2025_1091-43_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-43_2056_5728.citygml.zip",
+    "sha256": "2c348b5f08526548628a0ee5ffdc5e7e3413aa8bc9f4bde38351d83bfa72a03f"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1094-22/swissbuildings3d_3_0_2022_1094-22_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2022_1094-22_2056_5728.citygml.zip",
+    "sha256": "c2112d1d89e04904e4cb96fddffa8f9507195f273113c20864a73d1efd3019aa"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2019_1094-24/swissbuildings3d_3_0_2019_1094-24_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2019_1094-24_2056_5728.citygml.zip",
+    "sha256": "fb8800751d31fcc4ae73dbc0a57ea24e54b5e2073e9b70860751760a0b30a55e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1095-11/swissbuildings3d_3_0_2022_1095-11_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2022_1095-11_2056_5728.citygml.zip",
+    "sha256": "0fb30d1ca475767bddbea88099c071eecafb45acf1cedbbc2735b19933ff2158"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1095-12/swissbuildings3d_3_0_2022_1095-12_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2022_1095-12_2056_5728.citygml.zip",
+    "sha256": "132801ff42ef3fc2f27c0b74edba62bf3f3f6f88acf8c3abcb415aa3723a9cee"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2019_1095-13/swissbuildings3d_3_0_2019_1095-13_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2019_1095-13_2056_5728.citygml.zip",
+    "sha256": "46367e2bd97d4a17ca52d22b033d0dfb05b5e418514c9861323040227f5557c0"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2019_1095-14/swissbuildings3d_3_0_2019_1095-14_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2019_1095-14_2056_5728.citygml.zip",
+    "sha256": "00ed2019bd228f1258aa013969acef3a00b8a8280e3aae2e74e7a1ac813f3eb6"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1125-42/swissbuildings3d_3_0_2021_1125-42_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1125-42_2056_5728.citygml.zip",
+    "sha256": "460aa7d33c5f33bee3458cab1e8bb3731ddc0bc3519535eff740a7ac82ca8315"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1125-44/swissbuildings3d_3_0_2021_1125-44_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1125-44_2056_5728.citygml.zip",
+    "sha256": "d1597e3bfa37628fb392757b4e4c761729a1d1f5e1ed6e717c2d96f1224113e4"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1126-31/swissbuildings3d_3_0_2021_1126-31_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1126-31_2056_5728.citygml.zip",
+    "sha256": "b3053fc4a1ea48873ca5a3d6a4340910eb724d10eabb3df3617223897198cba2"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1126-33/swissbuildings3d_3_0_2021_1126-33_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1126-33_2056_5728.citygml.zip",
+    "sha256": "f4869cbf5b75c0de04de9f8d4e5ef7f0da0c3cbf3662b0a5a5d0ea0d9da296d5"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1145-22/swissbuildings3d_3_0_2021_1145-22_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1145-22_2056_5728.citygml.zip",
+    "sha256": "7cfcec1bca7e1d4c140809f4f40bc59fce35f52dd0620f0e3261ac822dbea796"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1146-11/swissbuildings3d_3_0_2021_1146-11_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1146-11_2056_5728.citygml.zip",
+    "sha256": "24e159c8e7cbd74560525cba0e7e64fb1b849abfc422c0aee883237a476bbce4"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-14/swissbuildings3d_3_0_2024_1150-14_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-14_2056_5728.citygml.zip",
+    "sha256": "67b6e1bd0b298fa7c763664a68578dcbaee896ce45e80d91b6444c8ce2de4d9c"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-23/swissbuildings3d_3_0_2024_1150-23_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-23_2056_5728.citygml.zip",
+    "sha256": "668897064f604d269245d814b69e72a32d1d5f8f5ac236995fa2c5601bda7568"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-24/swissbuildings3d_3_0_2024_1150-24_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-24_2056_5728.citygml.zip",
+    "sha256": "4fec27a880c7ae8086bb8be493b082b7f321171443c6401bedb97802e5cbff44"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-32/swissbuildings3d_3_0_2024_1150-32_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-32_2056_5728.citygml.zip",
+    "sha256": "fb7a680ecf9c5a7b846d1a3f5cc576b09971354a84e9898470a33223fdaac565"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-34/swissbuildings3d_3_0_2024_1150-34_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-34_2056_5728.citygml.zip",
+    "sha256": "ab6044b652b9e326fe5687e66a541115859f47104171fd7cbef724a71f025803"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-41/swissbuildings3d_3_0_2024_1150-41_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-41_2056_5728.citygml.zip",
+    "sha256": "9e13891b699f365873714bae443f284c3465285b7d49665c284aa36e9400c094"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-42/swissbuildings3d_3_0_2024_1150-42_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-42_2056_5728.citygml.zip",
+    "sha256": "801e4bc7e2efbb3e2838babd0ab221a7ba97c05ac3b1195c42e56faaeba6dd76"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-43/swissbuildings3d_3_0_2024_1150-43_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-43_2056_5728.citygml.zip",
+    "sha256": "f9f6f36920f9b170b4b498b1de4bf358fa33d5e90377f6f7d5793872bbb97d07"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-44/swissbuildings3d_3_0_2024_1150-44_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-44_2056_5728.citygml.zip",
+    "sha256": "ebb4355a87fe493841e663e8946ad6a1f89a632aa98e41a00ae9fc40faa7c142"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-21/swissbuildings3d_3_0_2021_1166-21_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-21_2056_5728.citygml.zip",
+    "sha256": "72e118432bf5924fba6ced18f3379697b786a02eed62ec34f165fe6d956ca8b1"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-22/swissbuildings3d_3_0_2021_1166-22_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-22_2056_5728.citygml.zip",
+    "sha256": "582946a005525d0ad3f5b537a4f9dfa4df7b71c414d763a61f13f2ea2b24073e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-23/swissbuildings3d_3_0_2021_1166-23_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-23_2056_5728.citygml.zip",
+    "sha256": "af176419924db7fd7c64425d6c51802bdf1ad8d53ee6048bb20a9c92effefd4e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-24/swissbuildings3d_3_0_2021_1166-24_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-24_2056_5728.citygml.zip",
+    "sha256": "0bfc90613511fbdcb33c86cb18f3a75987a766d3b74a38fcfcf7d16753fb834f"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-41/swissbuildings3d_3_0_2021_1166-41_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-41_2056_5728.citygml.zip",
+    "sha256": "037d9c1953b526fe8256ed7969a02ab72c04f3a22c244aaaab388a1689a9108e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-42/swissbuildings3d_3_0_2021_1166-42_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-42_2056_5728.citygml.zip",
+    "sha256": "574e9fd790d745d19073573e2f79b5a63d504d61b611dfd4487273a2c9b540d1"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-43/swissbuildings3d_3_0_2021_1166-43_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-43_2056_5728.citygml.zip",
+    "sha256": "2b7a7fdd472fdbe8aebdd018fd3aeff70840f1157edd9c5f7d2a2f9dd105dfd0"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-44/swissbuildings3d_3_0_2021_1166-44_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-44_2056_5728.citygml.zip",
+    "sha256": "fdc921e1432ea2fbbb1bcab7c55dbd1a532f221de4742d88db44cbebff1e3dab"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-11/swissbuildings3d_3_0_2021_1167-11_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-11_2056_5728.citygml.zip",
+    "sha256": "d1ade6fda110392baa71d0f30d8fcedc070647da8f40603f1a96502713e8b2f1"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-13/swissbuildings3d_3_0_2021_1167-13_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-13_2056_5728.citygml.zip",
+    "sha256": "cabf6f948827df1dd82ba24b666b1164bf15905750927e8a0c31821ba7beef3f"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-31/swissbuildings3d_3_0_2021_1167-31_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-31_2056_5728.citygml.zip",
+    "sha256": "2c9dd1c1a19b591e64aeab3432d739fb131ec7cf998c5e8b78c3c525d81c21a4"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-33/swissbuildings3d_3_0_2021_1167-33_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-33_2056_5728.citygml.zip",
+    "sha256": "365e57615877e469f61a29b5d7dc6e0a2062cd8ce7737e1ba3b71a0afd130d23"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-11/swissbuildings3d_3_0_2020_1243-11_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-11_2056_5728.gdb.zip",
+    "sha256": "92788bd6bcfddc0087a46f3c75038dbbbdae1d5a1d61d75451c99876bb725c47"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-12/swissbuildings3d_3_0_2020_1243-12_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-12_2056_5728.gdb.zip",
+    "sha256": "025cb2bd0c5e011e44b6134e5094c708a37653613c90142aa0a3c9f19566a016"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-13/swissbuildings3d_3_0_2020_1243-13_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-13_2056_5728.gdb.zip",
+    "sha256": "ee8f6971319529467b83fd16062db733f3567fe6325692f0bb35feed0c96deef"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-14/swissbuildings3d_3_0_2020_1243-14_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-14_2056_5728.gdb.zip",
+    "sha256": "56cf825178412e4f5cd20c0803e340288436e59604b7fd68c7474b37139529e4"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-31/swissbuildings3d_3_0_2020_1243-31_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-31_2056_5728.gdb.zip",
+    "sha256": "f4d644feee700463d2f677086ded7ac12edd64e1c82f16fb26a37f918ed51784"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-32/swissbuildings3d_3_0_2020_1243-32_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-32_2056_5728.gdb.zip",
+    "sha256": "35a52f111384c2895e3581aba6d816f14e103b993994578b55b7145fe454fa6e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1280-44/swissbuildings3d_3_0_2020_1280-44_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1280-44_2056_5728.gdb.zip",
+    "sha256": "70c2f1b26a742632a54d0f77e98be384f6c11a41470e7b5686ff0c99ed4a26ee"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1281-33/swissbuildings3d_3_0_2020_1281-33_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1281-33_2056_5728.gdb.zip",
+    "sha256": "8b28b04f3ea12ed2a838d6a26cab95584e8f96c7969a005b34fadc94bc4d6d1e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1281-34/swissbuildings3d_3_0_2020_1281-34_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1281-34_2056_5728.gdb.zip",
+    "sha256": "031b5a54b3c8edc26506b94a6393aef1652b4e4bf887263a374c2ae87edb5508"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1300-22/swissbuildings3d_3_0_2020_1300-22_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1300-22_2056_5728.gdb.zip",
+    "sha256": "765204d34ca297f19d64a819cfe39436e50de165a79673de50b159cff1d0bda7"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1300-24/swissbuildings3d_3_0_2020_1300-24_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1300-24_2056_5728.gdb.zip",
+    "sha256": "ad12d32cd2ff6a3ea02734bea881c588c59cb45b7dd8b671a3c1326947f6e027"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2015_1300-42/swissbuildings3d_3_0_2015_1300-42_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2015_1300-42_2056_5728.gdb.zip",
+    "sha256": "1115e8fff2a63cef635c0e3f8499c5725398232243a32613fbd13f78d708bc78"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-11/swissbuildings3d_3_0_2020_1301-11_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-11_2056_5728.gdb.zip",
+    "sha256": "275868282e100944f856dc8cd4bd435f76794ba9baef6bfede100d760f97287c"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-12/swissbuildings3d_3_0_2020_1301-12_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-12_2056_5728.gdb.zip",
+    "sha256": "2a9b572994249bc74d7251b09f8b595d12216e814c0f20fbe624af230ca7d798"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-13/swissbuildings3d_3_0_2020_1301-13_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-13_2056_5728.gdb.zip",
+    "sha256": "770a0c46f95554594290a4f80d1a109fca608de8a68be79e5938b0253ab2f6a3"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-14/swissbuildings3d_3_0_2020_1301-14_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-14_2056_5728.gdb.zip",
+    "sha256": "888eaac1f2a9e65610cd408349e1875913bf16303f228ab2e81ad9b4cf47a91e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-31/swissbuildings3d_3_0_2020_1301-31_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-31_2056_5728.gdb.zip",
+    "sha256": "ab10845e6426378a52e2182781f95f57a12eedee6f2c296302865ab97945dd31"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-32/swissbuildings3d_3_0_2020_1301-32_2056_5728.gdb.zip",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-32_2056_5728.gdb.zip",
+    "sha256": "6d8cad1c5168b5bf6fbba1b476976b2883281ef137290161c584eca0025627ae"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1333-34/swissbuildings3d_3_0_2024_1333-34_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1333-34_2056_5728.citygml.zip",
+    "sha256": "d27ae4012786d742735d6b88231028b5807dbdd7d1c2fb1962335cc2868f6459"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1333-43/swissbuildings3d_3_0_2024_1333-43_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1333-43_2056_5728.citygml.zip",
+    "sha256": "bb10d896f332aded552199ebb5779621cf3a5884a456ae21172490a61de9f26e"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1333-44/swissbuildings3d_3_0_2024_1333-44_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1333-44_2056_5728.citygml.zip",
+    "sha256": "a31b76587db2d9850d2d202340286db8d623901c517553621d2bbd633c2aed16"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-12/swissbuildings3d_3_0_2024_1353-12_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-12_2056_5728.citygml.zip",
+    "sha256": "0256f18c8f99598da96b7e7dcdd8efd214d28b376817c4186e2a67411af47f3c"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-14/swissbuildings3d_3_0_2024_1353-14_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-14_2056_5728.citygml.zip",
+    "sha256": "1179a57354ebb6c65907d2f9c0604f8835c718fbbdd03033b1e06f4b838f2f05"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-21/swissbuildings3d_3_0_2024_1353-21_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-21_2056_5728.citygml.zip",
+    "sha256": "be17cf578865f4aa21e42faac977b43e2af6441c3495b76a62131a1fe5ea217b"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-22/swissbuildings3d_3_0_2024_1353-22_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-22_2056_5728.citygml.zip",
+    "sha256": "0892e137184f56ad1ec396078c49b9e93c4743ecf45408f6ce6c635898a8b8cb"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-23/swissbuildings3d_3_0_2024_1353-23_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-23_2056_5728.citygml.zip",
+    "sha256": "f1f535ef1ffd19b276fd6c1748fdd54546aa068ae5fe82802b277cd29cf14df1"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-24/swissbuildings3d_3_0_2024_1353-24_2056_5728.citygml.zip",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-24_2056_5728.citygml.zip",
+    "sha256": "09d3298dde66ee8a887da4225d84c083bba1ee2536c6a3af46d3015a6a7b506a"
+   }
+  ],
+  "cableways": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bav.seilbahnen-bundeskonzession/seilbahnen-bundeskonzession/seilbahnen-bundeskonzession_2056_de.gpkg",
+    "file": "seilbahnen-bundeskonzession_de.gpkg",
+    "sha256": "822075dfbf6cdc30436869e819be6a41b638250bd3c55f6b9c5311de37601b07"
+   }
+  ],
+  "capitals": [
+   {
+    "url": "https://query.wikidata.org/sparql (SPARQL: canton P36 capital, P771 BFS number)",
+    "file": "wikidata_canton_capitals.csv",
+    "sha256": "142f8b089d938ed1c331ab7d556dcd316dafe840698965672b28a3c880026ac9"
+   }
+  ],
+  "climate": [
+   {
+    "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-climate-normals-grid/ch/ogd-climate-normals-grid.tnormy9120_ch01r.swiss.lv95_19910101000000_19910101000000.tif",
+    "file": "climate_tnormy9120.tif",
+    "sha256": "dc4959ead34e6488af4ac633d7706f8c47c5bc9abaa48e2d8c1961f5827aaf38"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-climate-normals-grid/ch/ogd-climate-normals-grid.rnormy9120_ch01r.swiss.lv95_19910101000000_19910101000000.tif",
+    "file": "climate_rnormy9120.tif",
+    "sha256": "b401d8db0a68b18d6bf7f472ba956cf1dc7b718793c9173b195390270157d997"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-climate-normals-grid/ch/ogd-climate-normals-grid.snormy9120_ch01r.swiss.lv95_19910101000000_19910101000000.tif",
+    "file": "climate_snormy9120.tif",
+    "sha256": "bfb75bb29014a6658158ff973bbf41917bd77e7cfff507aab0722e21024012d7"
+   }
+  ],
+  "communes": [
+   {
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/levels?date=01-01-2026&format=csv",
+    "file": "bfs_communes_levels_2026-01-01.csv",
+    "sha256": "1d68b882f68753e6b9667ec630035db5585c467338a2fc400da49335230f8776"
+   }
+  ],
+  "dem": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio/swissaltiregio_2056_5728.tif (full 10 m resolution, exact 50 m box average centred on multiples of 50 m, E 2455-2870 km N 1040-1330 km)",
+    "file": "swissaltiregio_50m.tif",
+    "sha256": "56282ca2d2c9c437193ecd0edfd987f6dff49fdb1e5b001960a75021d7cfc0d6"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio/swissaltiregio_2056_5728.tif (full 10 m resolution, exact 100 m block average on the hectare grid, E 2455-2870 km N 1040-1330 km)",
+    "file": "swissaltiregio_100m.tif",
+    "sha256": "c72f53688a2a4805486e6d881ed12edb9b4c1dd418841e40a9291484e1ae6152"
+   }
+  ],
+  "elec": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bfe.elektrizitaetsproduktionsanlagen/elektrizitaetsproduktionsanlagen/elektrizitaetsproduktionsanlagen_2056.csv.zip",
+    "file": "elektrizitaetsproduktionsanlagen.csv.zip",
+    "sha256": "00132bd0ee0f4ce90a4961032f9d2a42245dd01f62570f728a60dfc573fbcc5f"
+   }
+  ],
+  "foehn": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bafu.wald-foehnhaeufigkeit_jahr/wald-foehnhaeufigkeit_jahr/wald-foehnhaeufigkeit_jahr_2056.tif",
+    "file": "wald-foehnhaeufigkeit_jahr.tif",
+    "sha256": "ef2d2b0e3e03d8e64f66646165f70436aef950d515ae16ecd209c6dc2a242b14"
+   }
+  ],
+  "gtfs": [
+   {
+    "url": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd/download/gtfs_fp2026_20261125.zip",
+    "file": "gtfs_fp2026_20261125.zip",
+    "sha256": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6"
+   }
+  ],
+  "history": [
+   {
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi1850_r1992.zip",
+    "file": "hist/inventory_sgi1850_r1992.zip",
+    "sha256": "12b43ca81f4ec200b79043144993268f5055fab743a374e48e12a687129c0a75"
+   },
+   {
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi1931_r2022.zip",
+    "file": "hist/inventory_sgi1931_r2022.zip",
+    "sha256": "563d3f8241f9eb4f770c10d8dc6e09ebc3ba734f08e7c3b70fa41532acc64b8b"
+   },
+   {
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi1973_r1976.zip",
+    "file": "hist/inventory_sgi1973_r1976.zip",
+    "sha256": "69a13fde7b142dd29b2f07a6bf5a4923750b502661995ca518e992a591e86145"
+   },
+   {
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi2016_r2020.zip",
+    "file": "hist/inventory_sgi2016_r2020.zip",
+    "sha256": "36ff3252f24f76f0a93eafaa29086ba63725cc2cc99593deca34c15699e933a7"
+   },
+   {
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi2023_r2026.zip",
+    "file": "hist/inventory_sgi2023_r2026.zip",
+    "sha256": "3dd627a803da9e277b14e271a461c91a41756f0c1ad3e9d4c8688ce17bacb61c"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2010/statistik-bevoelkerung_haushalte_2010_ha_2056.parquet",
+    "file": "hist/statpop_2010_ha.parquet",
+    "sha256": "f10589f243c20272ab297b3e152ffaa15f4e5c384e9485fe1a62c79d5ff114d9"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2015/statistik-bevoelkerung_haushalte_2015_ha_2056.parquet",
+    "file": "hist/statpop_2015_ha.parquet",
+    "sha256": "bb904a44511253a88d408b47d6a40abd8b56340042ef650574042fd7cb2bf0ca"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2020/statistik-bevoelkerung_haushalte_2020_ha_2056.parquet",
+    "file": "hist/statpop_2020_ha.parquet",
+    "sha256": "fbcc27230061c60f4bf6c497f9ec79310f25cef3774b010f8a9af7c38265eeb1"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_1990/statistik-bevoelkerung_haushalte_1990_ha_21781.csv",
+    "file": "hist/census_1990_ha.csv",
+    "sha256": "28bcb2168c4cc9458011d62e11841089aca25182cfc2796f1506a159eb5e21b3"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2000/statistik-bevoelkerung_haushalte_2000_ha_21781.csv",
+    "file": "hist/census_2000_ha.csv",
+    "sha256": "681f7f32816c5a301f58d92ba3a314b5b46b48b5c52c262f92248895a2e0ac18"
+   },
+   {
+    "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-4004000000_101/px-x-4004000000_101.px (POST json-stat2, all regions and years)",
+    "file": "hist/census_1850_2000_gemeinden.json",
+    "sha256": "b760326a7a48a4a93e4ba7bc7a6c7519bde8c559366e908a0023562f1171c5bf"
+   },
+   {
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/correspondances?startPeriod=05-12-2000&endPeriod=01-01-2026&format=csv",
+    "file": "hist/correspondances_2000_2026_noexchange.csv",
+    "sha256": "5ccedad2b4365cdab692edfea7ab2e58ba93cc79c7be84a430ded3b93e619a05"
+   },
+   {
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/mutations?startPeriod=12-09-1848&endPeriod=05-12-2000&format=csv",
+    "file": "hist/mutations_1848_2000.csv",
+    "sha256": "dc27d405dab31b61c51b66c23e98ab2744b48592ad9925762f24b54551eaae82"
+   },
+   {
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/snapshot?date=05-12-2000&format=csv",
+    "file": "hist/snapshot_2000.csv",
+    "sha256": "db3b0d6e7b1e2919b98f92c1e9be8c1b51150869f0169a514a2d0aaf498c69a4"
+   },
+   {
+    "url": "https://archive.opentransportdata.swiss/timetable_gtfs/timetable-2020-gtfs2020/GTFS_FP2020_2020-09-02.zip",
+    "file": "hist/GTFS_FP2020_2020-09-02.zip",
+    "sha256": "8b2e2eb45817547f71a752047f9d600911b2ec3d017f7e5e721942c8fcc11177"
+   },
+   {
+    "url": "https://archive.opentransportdata.swiss/timetable_gtfs/timetable-2022-gtfs2020/GTFS_FP2022_2022-03-02_09-15.zip",
+    "file": "hist/GTFS_FP2022_2022-03-02_09-15.zip",
+    "sha256": "974ae9dc21ac4d37807706f6176f920f8fdb6af8349bc68ae3b0e84b1551d3bb"
+   }
+  ],
+  "hydro": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bfe.statistik-wasserkraftanlagen/statistik-wasserkraftanlagen/statistik-wasserkraftanlagen_2056.gpkg",
+    "file": "statistik-wasserkraftanlagen.gpkg",
+    "sha256": "1657cfa81e731345ea41aeed0d24d2f2adcce3bc24beb94400a4a8849e43db0f"
+   }
+  ],
+  "ibex": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bafu.fauna-steinbockkolonien/fauna-steinbockkolonien/fauna-steinbockkolonien_2056.shp.zip",
+    "file": "steinbockkolonien.shp.zip",
+    "sha256": "d8dbbd7f5a02d52dd26db9af21f6655185e3a2935e859e369f129c20b7c2c46f"
+   }
+  ],
+  "kgs": [
+   {
+    "url": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+    "file": "kulturgueter.xtf.zip",
+    "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829"
+   }
+  ],
+  "mutations": [
+   {
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/mutations?startPeriod=01-01-2024&endPeriod=01-01-2026&includeTerritoryExchange=false&format=csv",
+    "file": "bfs_mutations_2024_2026.csv",
+    "sha256": "e9a33257cdd9b1ef4de59ce00951bae544204f7c27e34a9a5101ac856cf3ac88"
+   }
+  ],
+  "names": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissnames3d/swissnames3d_2026/swissnames3d_2026_2056.csv.zip",
+    "file": "swissnames3d_2026.csv.zip",
+    "sha256": "e488e19f10a392e75aec35f7dc0a915dde1fe859b16e86eb36756854424f96dd"
+   }
+  ],
+  "national_park": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bafu.schutzgebiete-schweizerischer_nationalpark/schutzgebiete-schweizerischer_nationalpark/schutzgebiete-schweizerischer_nationalpark_2056.shp.zip",
+    "file": "nationalpark.shp.zip",
+    "sha256": "2e65eccf48d0c8c36a00f9f85e82b950af6ac3da23d0dc88e469de8443ad6df9"
+   }
+  ],
+  "nuclear": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bfe.kernkraftwerke/kernkraftwerke/kernkraftwerke_2056.gpkg",
+    "file": "kernkraftwerke.gpkg",
+    "sha256": "daa2c096a491a55c0785e85902509735680b36a69f1d5a2cd22abe49ca21d81f"
+   }
+  ],
+  "rail_load": [
+   {
+    "url": "https://data.geo.admin.ch/ch.are.belastung-personenverkehr-bahn/belastung-personenverkehr-bahn/belastung-personenverkehr-bahn_2056.gpkg",
+    "file": "belastung-personenverkehr-bahn.gpkg",
+    "sha256": "fa7db23688fa7a8d38252eefcd7f3e751ff726b2d5886abd6d868934874cdf72"
+   }
+  ],
+  "skilifts": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.bahnen-winter/bahnen-winter/bahnen-winter_2056.gpkg",
+    "file": "bahnen-winter.gpkg",
+    "sha256": "a908bf95ee2ee2833d1a01b6d5ff1c998371046fd99dde58f0dd2ccf64ed4c01"
+   }
+  ],
+  "snow": [
+   {
+    "url": "https://zhw-b.s3.cloud.switch.ch/envicloud/doi/envidat.759/data.zip (Range read of data_reference/hs_reference_1991_2020.nc only)",
+    "file": "hist/hs_reference_1991_2020.nc",
+    "sha256": "4550807665ab0d2bc692fc1deff5003e06823dcd4c78d6b5deb1c4190ea4aad6"
+   }
+  ],
+  "statent": [
+   {
+    "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-0602010000_102/px-x-0602010000_102.px (POST, latest year, all Gemeinden)",
+    "file": "statent_gemeinde.json",
+    "sha256": "7f4a001da64d4aa4f5885aaf6f4eabd18e81703fc90737d2a79ffafdc0ff1e88"
+   }
+  ],
+  "statpop": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2025/statistik-bevoelkerung_haushalte_2025_ha_2056.parquet",
+    "file": "statpop_2025_ha.parquet",
+    "sha256": "84a889f697c80c37f0855a867680f7763e02b6211bcd8bfaaa701d676632ada9"
+   },
+   {
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2025/statistik-bevoelkerung_haushalte_2025_gmde_2056.parquet",
+    "file": "statpop_2025_gmde.parquet",
+    "sha256": "edd57f81392a34ba55dadbe2218c3bd274a95f9ac5fefc7f1500158c6cea2906"
+   }
+  ],
+  "timberline": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bafu.wald-obere_waldgrenze/wald-obere_waldgrenze/wald-obere_waldgrenze_2056.tif",
+    "file": "wald-obere_waldgrenze.tif",
+    "sha256": "430654a2597184d8d27adda27e495d28b65725685de03ac279062de0a0b0cbc2"
+   }
+  ],
+  "tlmregio": [
+   {
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swisstlmregio/swisstlmregio_2026/swisstlmregio_2026_2056.gpkg.zip",
+    "file": "swisstlmregio_2026.gpkg.zip",
+    "sha256": "e3920b54d747677618090addd071a5260208f4b00cd41ecc17d5e50dd2da7a12"
+   }
+  ],
+  "unesco_culture": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bak.schutzgebiete-unesco_weltkulturerbe/schutzgebiete-unesco_weltkulturerbe/schutzgebiete-unesco_weltkulturerbe_2056.gpkg",
+    "file": "unesco-weltkulturerbe.gpkg",
+    "sha256": "1e1b12280e29d9dd74616654181bb35fd5ac0fc7175a33e5584fe4c1a57d4419"
+   }
+  ],
+  "unesco_nature": [
+   {
+    "url": "https://data.geo.admin.ch/ch.bafu.unesco-weltnaturerbe/unesco-weltnaturerbe/unesco-weltnaturerbe_2056.shp.zip",
+    "file": "unesco-weltnaturerbe.shp.zip",
+    "sha256": "a902d3f55efe77e3f1eeb35b8098a10d76eb5c473921326e18e7fa751b083d17"
+   }
+  ]
+ }
+}

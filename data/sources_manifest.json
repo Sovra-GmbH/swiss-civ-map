@@ -1,0 +1,1097 @@
+{
+ "agri": {
+  "files": [
+   {
+    "bytes": 1055201,
+    "fetched": "2026-11-27T20:43:49+00:00",
+    "file": "klimaeignung-kulturland.gdb.zip",
+    "sha256": "8cc6467bcc30b5e4588aecb829c959313298ae2ca0369f50e14fd51c191a2e89",
+    "url": "https://data.geo.admin.ch/ch.blw.klimaeignung-kulturland/klimaeignung-kulturland/klimaeignung-kulturland_2056.gdb.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "arealstatistik": {
+  "files": [
+   {
+    "bytes": 49577238,
+    "fetched": "2026-11-27T20:43:34+00:00",
+    "file": "arealstatistik-zeitreihe.csv.zip",
+    "sha256": "a2a856ce4e40a930430f2426afa578c061d1ffbb95ba5988aaa225f4ddeb95c0",
+    "url": "https://data.geo.admin.ch/ch.bfs.arealstatistik/arealstatistik-zeitreihe/arealstatistik-zeitreihe_2056.csv.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "bln": {
+  "files": [
+   {
+    "bytes": 2404483,
+    "fetched": "2026-11-27T20:43:48+00:00",
+    "file": "bln.shp.zip",
+    "sha256": "83bf017d8019201a8ad2703c0e479bc5bf2ae8f44832a06af7a5edabcbd17f03",
+    "url": "https://data.geo.admin.ch/ch.bafu.bundesinventare-bln/bundesinventare-bln/bundesinventare-bln_2056.shp.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "boundaries": {
+  "files": [
+   {
+    "bytes": 37361779,
+    "fetched": "2026-11-27T20:43:25+00:00",
+    "file": "swissboundaries3d_2026-01.gpkg.zip",
+    "sha256": "68e922353c76fa5db3cef06a32f9711c0198faa6fbd2b5bcde9edc88b0f8999f",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "buildings": {
+  "files": [
+   {
+    "bytes": 6580940,
+    "fetched": "2026-11-28T04:29:22+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1047-32_2056_5728.citygml.zip",
+    "sha256": "ec875c2edd80ac85d6b5fcd05f94bb097b8a19305c61c44227f465010b5ac150",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1047-32/swissbuildings3d_3_0_2021_1047-32_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 150351948,
+    "fetched": "2026-11-28T04:29:26+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1047-34_2056_5728.citygml.zip",
+    "sha256": "2d54a56732f4fd2e01f0f75dee6ef3d36932ba1d05085232939f269e9a8ddf0c",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1047-34/swissbuildings3d_3_0_2024_1047-34_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 28374361,
+    "fetched": "2026-11-28T04:29:27+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1047-41_2056_5728.citygml.zip",
+    "sha256": "64b02e8e6bdd675a1dae6a47ad4e6066c0d5bc51548409893f3853019eb81795",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1047-41/swissbuildings3d_3_0_2021_1047-41_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 129350019,
+    "fetched": "2026-11-28T04:29:30+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1047-43_2056_5728.citygml.zip",
+    "sha256": "dce717768cc6654f2375a61ecd9cdd9c914f77cf2e39c77b5dd3b233bfd28dbe",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1047-43/swissbuildings3d_3_0_2024_1047-43_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 70432501,
+    "fetched": "2026-11-28T04:29:33+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1067-12_2056_5728.citygml.zip",
+    "sha256": "f4cfde3a68dc42a6cacf60a608fe40bc679858c53b8c8e38551ac9393cb0deac",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1067-12/swissbuildings3d_3_0_2024_1067-12_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 86532965,
+    "fetched": "2026-11-28T04:29:36+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1067-21_2056_5728.citygml.zip",
+    "sha256": "0580971e7ed84775f862f974e6b0159081f630ba5dd47060e0ce0786e62ccbba",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1067-21/swissbuildings3d_3_0_2024_1067-21_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 29534409,
+    "fetched": "2026-11-28T04:29:38+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-11_2056_5728.citygml.zip",
+    "sha256": "5594fd194219083f1365c8cc0057c24d03d9b21db38846ef6742724a13488d64",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-11/swissbuildings3d_3_0_2025_1072-11_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 27773610,
+    "fetched": "2026-11-28T04:29:40+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-12_2056_5728.citygml.zip",
+    "sha256": "c03a4523cbdac3e16783a32f69091f317db77fd8060c291b9e28754246f31a76",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-12/swissbuildings3d_3_0_2025_1072-12_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 8534284,
+    "fetched": "2026-11-28T04:29:40+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-13_2056_5728.citygml.zip",
+    "sha256": "604f7e50a5b35a2e5c2411f77c77ef48cac5cfc589868ba37a27547e19fd4994",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-13/swissbuildings3d_3_0_2025_1072-13_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 94735840,
+    "fetched": "2026-11-28T04:29:43+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-14_2056_5728.citygml.zip",
+    "sha256": "35cc14261348a72a712d757bb0744b0f3e7023fb476671df2b5a58f5e4ecdf46",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-14/swissbuildings3d_3_0_2025_1072-14_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 30664287,
+    "fetched": "2026-11-28T04:40:22+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-21_2056_5728.citygml.zip",
+    "sha256": "ca9c41fc72c2d524268367940e3e5c51542589f32b4381b0370cbf8abb92e128",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-21/swissbuildings3d_3_0_2025_1072-21_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 47059865,
+    "fetched": "2026-11-28T04:40:23+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-23_2056_5728.citygml.zip",
+    "sha256": "80dd99ebfd3ee55f64e3cef0d904834c3f397161269510aa78c88d5fbe47934c",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-23/swissbuildings3d_3_0_2025_1072-23_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 13692146,
+    "fetched": "2026-11-28T04:40:24+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-31_2056_5728.citygml.zip",
+    "sha256": "64a38692ce2f10f1787f3cad236bb492661a0ea4be1ba597663a20131087f5e0",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-31/swissbuildings3d_3_0_2025_1072-31_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 6413906,
+    "fetched": "2026-11-28T04:40:24+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-32_2056_5728.citygml.zip",
+    "sha256": "d6822a189ec8c0e4ba97a1905d5ef2d30a67641e15f913c077b2deef40e59142",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-32/swissbuildings3d_3_0_2025_1072-32_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 23686179,
+    "fetched": "2026-11-28T04:40:25+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1072-41_2056_5728.citygml.zip",
+    "sha256": "a252f45fb83688858cf8167d4873402a58cebdd374771cdfbbd4126fe207bf8f",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1072-41/swissbuildings3d_3_0_2025_1072-41_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 16196958,
+    "fetched": "2026-11-28T04:40:25+00:00",
+    "file": "bld/swissbuildings3d_3_0_2022_1074-44_2056_5728.citygml.zip",
+    "sha256": "d419add557295c3e8d01777039fdede252d4fcceb66d8f3200f7d1bc0707581b",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1074-44/swissbuildings3d_3_0_2022_1074-44_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 62424785,
+    "fetched": "2026-11-28T04:29:45+00:00",
+    "file": "bld/swissbuildings3d_3_0_2022_1075-33_2056_5728.citygml.zip",
+    "sha256": "462ba725513e8e61e4a9f89812a603218929ac42d94bb9177083d50716ce3d46",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1075-33/swissbuildings3d_3_0_2022_1075-33_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 46486527,
+    "fetched": "2026-11-28T04:29:46+00:00",
+    "file": "bld/swissbuildings3d_3_0_2022_1075-34_2056_5728.citygml.zip",
+    "sha256": "51c1185a3de1e1328e3b6986e21f87164021a63aeb1912577d7d9cdb3f4d80b3",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1075-34/swissbuildings3d_3_0_2022_1075-34_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 50647964,
+    "fetched": "2026-11-28T04:40:27+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-13_2056_5728.citygml.zip",
+    "sha256": "92b7254a73f564a79e48adbb94d33f68a0924a3c5903b7da7fa9cd5838858422",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-13/swissbuildings3d_3_0_2025_1091-13_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 91225742,
+    "fetched": "2026-11-28T04:29:48+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-14_2056_5728.citygml.zip",
+    "sha256": "a0dc1e6914a8dc1a0148a312ff4f69f2533ac5c594079debf1f73521d61d3ddb",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-14/swissbuildings3d_3_0_2025_1091-14_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 185394573,
+    "fetched": "2026-11-28T04:08:51+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-23_2056_5728.citygml.zip",
+    "sha256": "3f476b03e87a311dc8dbb9b7e08ece450ce9af3616fa025aac97ae92b97ba3e9",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-23/swissbuildings3d_3_0_2025_1091-23_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 15768623,
+    "fetched": "2026-11-28T04:40:27+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-31_2056_5728.citygml.zip",
+    "sha256": "075226039e4120f85048e7443f19628bb1d55b60de2d90dfccdef8d18acffe57",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-31/swissbuildings3d_3_0_2025_1091-31_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 64754775,
+    "fetched": "2026-11-28T04:29:50+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-32_2056_5728.citygml.zip",
+    "sha256": "6667435bd1eeff548feca4391c8366ea5547333b1c0d339b54e5448e62e117bc",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-32/swissbuildings3d_3_0_2025_1091-32_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 11810018,
+    "fetched": "2026-11-28T04:40:28+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-33_2056_5728.citygml.zip",
+    "sha256": "cca6a204cca81edd86086936aef2b302a44fcfd95fa810cf0366e9e2eaf0aef4",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-33/swissbuildings3d_3_0_2025_1091-33_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 26198921,
+    "fetched": "2026-11-28T04:29:51+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-34_2056_5728.citygml.zip",
+    "sha256": "b9e6843350b464eaca01e40381575b89ce78be2825db207194c5aab2292f7a5f",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-34/swissbuildings3d_3_0_2025_1091-34_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 257962042,
+    "fetched": "2026-11-28T04:29:56+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-41_2056_5728.citygml.zip",
+    "sha256": "12bed8111be75f6008fbd3ea8aad7494c406acb1837710aee26f616fe5f63239",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-41/swissbuildings3d_3_0_2025_1091-41_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 56616760,
+    "fetched": "2026-11-28T04:29:58+00:00",
+    "file": "bld/swissbuildings3d_3_0_2025_1091-43_2056_5728.citygml.zip",
+    "sha256": "2c348b5f08526548628a0ee5ffdc5e7e3413aa8bc9f4bde38351d83bfa72a03f",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2025_1091-43/swissbuildings3d_3_0_2025_1091-43_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 21615986,
+    "fetched": "2026-11-28T04:40:28+00:00",
+    "file": "bld/swissbuildings3d_3_0_2022_1094-22_2056_5728.citygml.zip",
+    "sha256": "c2112d1d89e04904e4cb96fddffa8f9507195f273113c20864a73d1efd3019aa",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1094-22/swissbuildings3d_3_0_2022_1094-22_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 47108942,
+    "fetched": "2026-11-28T04:40:30+00:00",
+    "file": "bld/swissbuildings3d_3_0_2019_1094-24_2056_5728.citygml.zip",
+    "sha256": "fb8800751d31fcc4ae73dbc0a57ea24e54b5e2073e9b70860751760a0b30a55e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2019_1094-24/swissbuildings3d_3_0_2019_1094-24_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 50483498,
+    "fetched": "2026-11-28T04:30:00+00:00",
+    "file": "bld/swissbuildings3d_3_0_2022_1095-11_2056_5728.citygml.zip",
+    "sha256": "0fb30d1ca475767bddbea88099c071eecafb45acf1cedbbc2735b19933ff2158",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1095-11/swissbuildings3d_3_0_2022_1095-11_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 16233341,
+    "fetched": "2026-11-28T04:30:01+00:00",
+    "file": "bld/swissbuildings3d_3_0_2022_1095-12_2056_5728.citygml.zip",
+    "sha256": "132801ff42ef3fc2f27c0b74edba62bf3f3f6f88acf8c3abcb415aa3723a9cee",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2022_1095-12/swissbuildings3d_3_0_2022_1095-12_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 19285785,
+    "fetched": "2026-11-28T04:40:30+00:00",
+    "file": "bld/swissbuildings3d_3_0_2019_1095-13_2056_5728.citygml.zip",
+    "sha256": "46367e2bd97d4a17ca52d22b033d0dfb05b5e418514c9861323040227f5557c0",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2019_1095-13/swissbuildings3d_3_0_2019_1095-13_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 22039160,
+    "fetched": "2026-11-28T04:40:31+00:00",
+    "file": "bld/swissbuildings3d_3_0_2019_1095-14_2056_5728.citygml.zip",
+    "sha256": "00ed2019bd228f1258aa013969acef3a00b8a8280e3aae2e74e7a1ac813f3eb6",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2019_1095-14/swissbuildings3d_3_0_2019_1095-14_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 12943876,
+    "fetched": "2026-11-28T04:30:02+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1125-42_2056_5728.citygml.zip",
+    "sha256": "460aa7d33c5f33bee3458cab1e8bb3731ddc0bc3519535eff740a7ac82ca8315",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1125-42/swissbuildings3d_3_0_2021_1125-42_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 21200066,
+    "fetched": "2026-11-28T04:30:03+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1125-44_2056_5728.citygml.zip",
+    "sha256": "d1597e3bfa37628fb392757b4e4c761729a1d1f5e1ed6e717c2d96f1224113e4",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1125-44/swissbuildings3d_3_0_2021_1125-44_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 55774769,
+    "fetched": "2026-11-28T04:30:04+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1126-31_2056_5728.citygml.zip",
+    "sha256": "b3053fc4a1ea48873ca5a3d6a4340910eb724d10eabb3df3617223897198cba2",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1126-31/swissbuildings3d_3_0_2021_1126-31_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 67707321,
+    "fetched": "2026-11-28T04:30:06+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1126-33_2056_5728.citygml.zip",
+    "sha256": "f4869cbf5b75c0de04de9f8d4e5ef7f0da0c3cbf3662b0a5a5d0ea0d9da296d5",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1126-33/swissbuildings3d_3_0_2021_1126-33_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 9970140,
+    "fetched": "2026-11-28T04:40:32+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1145-22_2056_5728.citygml.zip",
+    "sha256": "7cfcec1bca7e1d4c140809f4f40bc59fce35f52dd0620f0e3261ac822dbea796",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1145-22/swissbuildings3d_3_0_2021_1145-22_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 19439710,
+    "fetched": "2026-11-28T04:40:32+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1146-11_2056_5728.citygml.zip",
+    "sha256": "24e159c8e7cbd74560525cba0e7e64fb1b849abfc422c0aee883237a476bbce4",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1146-11/swissbuildings3d_3_0_2021_1146-11_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 25585499,
+    "fetched": "2026-11-28T04:40:33+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-14_2056_5728.citygml.zip",
+    "sha256": "67b6e1bd0b298fa7c763664a68578dcbaee896ce45e80d91b6444c8ce2de4d9c",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-14/swissbuildings3d_3_0_2024_1150-14_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 56711566,
+    "fetched": "2026-11-28T04:30:07+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-23_2056_5728.citygml.zip",
+    "sha256": "668897064f604d269245d814b69e72a32d1d5f8f5ac236995fa2c5601bda7568",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-23/swissbuildings3d_3_0_2024_1150-23_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 31363872,
+    "fetched": "2026-11-28T04:40:34+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-24_2056_5728.citygml.zip",
+    "sha256": "4fec27a880c7ae8086bb8be493b082b7f321171443c6401bedb97802e5cbff44",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-24/swissbuildings3d_3_0_2024_1150-24_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 26178969,
+    "fetched": "2026-11-28T04:40:35+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-32_2056_5728.citygml.zip",
+    "sha256": "fb7a680ecf9c5a7b846d1a3f5cc576b09971354a84e9898470a33223fdaac565",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-32/swissbuildings3d_3_0_2024_1150-32_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 3424427,
+    "fetched": "2026-11-28T04:40:36+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-34_2056_5728.citygml.zip",
+    "sha256": "ab6044b652b9e326fe5687e66a541115859f47104171fd7cbef724a71f025803",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-34/swissbuildings3d_3_0_2024_1150-34_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 86997343,
+    "fetched": "2026-11-28T04:30:10+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-41_2056_5728.citygml.zip",
+    "sha256": "9e13891b699f365873714bae443f284c3465285b7d49665c284aa36e9400c094",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-41/swissbuildings3d_3_0_2024_1150-41_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 26965500,
+    "fetched": "2026-11-28T04:40:36+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-42_2056_5728.citygml.zip",
+    "sha256": "801e4bc7e2efbb3e2838babd0ab221a7ba97c05ac3b1195c42e56faaeba6dd76",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-42/swissbuildings3d_3_0_2024_1150-42_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 33494563,
+    "fetched": "2026-11-28T04:30:11+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-43_2056_5728.citygml.zip",
+    "sha256": "f9f6f36920f9b170b4b498b1de4bf358fa33d5e90377f6f7d5793872bbb97d07",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-43/swissbuildings3d_3_0_2024_1150-43_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 6663166,
+    "fetched": "2026-11-28T04:40:37+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1150-44_2056_5728.citygml.zip",
+    "sha256": "ebb4355a87fe493841e663e8946ad6a1f89a632aa98e41a00ae9fc40faa7c142",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1150-44/swissbuildings3d_3_0_2024_1150-44_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 13290558,
+    "fetched": "2026-11-28T04:40:37+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-21_2056_5728.citygml.zip",
+    "sha256": "72e118432bf5924fba6ced18f3379697b786a02eed62ec34f165fe6d956ca8b1",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-21/swissbuildings3d_3_0_2021_1166-21_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 31835752,
+    "fetched": "2026-11-28T04:40:38+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-22_2056_5728.citygml.zip",
+    "sha256": "582946a005525d0ad3f5b537a4f9dfa4df7b71c414d763a61f13f2ea2b24073e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-22/swissbuildings3d_3_0_2021_1166-22_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 14028291,
+    "fetched": "2026-11-28T04:30:12+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-23_2056_5728.citygml.zip",
+    "sha256": "af176419924db7fd7c64425d6c51802bdf1ad8d53ee6048bb20a9c92effefd4e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-23/swissbuildings3d_3_0_2021_1166-23_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 91870063,
+    "fetched": "2026-11-28T04:30:14+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-24_2056_5728.citygml.zip",
+    "sha256": "0bfc90613511fbdcb33c86cb18f3a75987a766d3b74a38fcfcf7d16753fb834f",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-24/swissbuildings3d_3_0_2021_1166-24_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 52225017,
+    "fetched": "2026-11-28T04:30:15+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-41_2056_5728.citygml.zip",
+    "sha256": "037d9c1953b526fe8256ed7969a02ab72c04f3a22c244aaaab388a1689a9108e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-41/swissbuildings3d_3_0_2021_1166-41_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 168679560,
+    "fetched": "2026-11-28T04:30:20+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-42_2056_5728.citygml.zip",
+    "sha256": "574e9fd790d745d19073573e2f79b5a63d504d61b611dfd4487273a2c9b540d1",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-42/swissbuildings3d_3_0_2021_1166-42_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 15663155,
+    "fetched": "2026-11-28T04:40:39+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-43_2056_5728.citygml.zip",
+    "sha256": "2b7a7fdd472fdbe8aebdd018fd3aeff70840f1157edd9c5f7d2a2f9dd105dfd0",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-43/swissbuildings3d_3_0_2021_1166-43_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 16341995,
+    "fetched": "2026-11-28T04:40:40+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1166-44_2056_5728.citygml.zip",
+    "sha256": "fdc921e1432ea2fbbb1bcab7c55dbd1a532f221de4742d88db44cbebff1e3dab",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1166-44/swissbuildings3d_3_0_2021_1166-44_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 12284246,
+    "fetched": "2026-11-28T04:40:40+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-11_2056_5728.citygml.zip",
+    "sha256": "d1ade6fda110392baa71d0f30d8fcedc070647da8f40603f1a96502713e8b2f1",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-11/swissbuildings3d_3_0_2021_1167-11_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 51257032,
+    "fetched": "2026-11-28T04:40:42+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-13_2056_5728.citygml.zip",
+    "sha256": "cabf6f948827df1dd82ba24b666b1164bf15905750927e8a0c31821ba7beef3f",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-13/swissbuildings3d_3_0_2021_1167-13_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 49490240,
+    "fetched": "2026-11-28T04:40:43+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-31_2056_5728.citygml.zip",
+    "sha256": "2c9dd1c1a19b591e64aeab3432d739fb131ec7cf998c5e8b78c3c525d81c21a4",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-31/swissbuildings3d_3_0_2021_1167-31_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 13783875,
+    "fetched": "2026-11-28T04:40:44+00:00",
+    "file": "bld/swissbuildings3d_3_0_2021_1167-33_2056_5728.citygml.zip",
+    "sha256": "365e57615877e469f61a29b5d7dc6e0a2062cd8ce7737e1ba3b71a0afd130d23",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2021_1167-33/swissbuildings3d_3_0_2021_1167-33_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 18743519,
+    "fetched": "2026-11-28T04:33:16+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-11_2056_5728.gdb.zip",
+    "sha256": "92788bd6bcfddc0087a46f3c75038dbbbdae1d5a1d61d75451c99876bb725c47",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-11/swissbuildings3d_3_0_2020_1243-11_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 18236718,
+    "fetched": "2026-11-28T04:33:16+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-12_2056_5728.gdb.zip",
+    "sha256": "025cb2bd0c5e011e44b6134e5094c708a37653613c90142aa0a3c9f19566a016",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-12/swissbuildings3d_3_0_2020_1243-12_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 32280050,
+    "fetched": "2026-11-28T04:33:17+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-13_2056_5728.gdb.zip",
+    "sha256": "ee8f6971319529467b83fd16062db733f3567fe6325692f0bb35feed0c96deef",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-13/swissbuildings3d_3_0_2020_1243-13_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 47529106,
+    "fetched": "2026-11-28T04:33:19+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-14_2056_5728.gdb.zip",
+    "sha256": "56cf825178412e4f5cd20c0803e340288436e59604b7fd68c7474b37139529e4",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-14/swissbuildings3d_3_0_2020_1243-14_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 4519793,
+    "fetched": "2026-11-28T04:33:19+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-31_2056_5728.gdb.zip",
+    "sha256": "f4d644feee700463d2f677086ded7ac12edd64e1c82f16fb26a37f918ed51784",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-31/swissbuildings3d_3_0_2020_1243-31_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 24534931,
+    "fetched": "2026-11-28T04:33:20+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1243-32_2056_5728.gdb.zip",
+    "sha256": "35a52f111384c2895e3581aba6d816f14e103b993994578b55b7145fe454fa6e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1243-32/swissbuildings3d_3_0_2020_1243-32_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 396650,
+    "fetched": "2026-11-28T04:40:44+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1280-44_2056_5728.gdb.zip",
+    "sha256": "70c2f1b26a742632a54d0f77e98be384f6c11a41470e7b5686ff0c99ed4a26ee",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1280-44/swissbuildings3d_3_0_2020_1280-44_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 13348199,
+    "fetched": "2026-11-28T04:40:45+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1281-33_2056_5728.gdb.zip",
+    "sha256": "8b28b04f3ea12ed2a838d6a26cab95584e8f96c7969a005b34fadc94bc4d6d1e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1281-33/swissbuildings3d_3_0_2020_1281-33_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 12222717,
+    "fetched": "2026-11-28T04:40:45+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1281-34_2056_5728.gdb.zip",
+    "sha256": "031b5a54b3c8edc26506b94a6393aef1652b4e4bf887263a374c2ae87edb5508",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1281-34/swissbuildings3d_3_0_2020_1281-34_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 16284460,
+    "fetched": "2026-11-28T04:33:21+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1300-22_2056_5728.gdb.zip",
+    "sha256": "765204d34ca297f19d64a819cfe39436e50de165a79673de50b159cff1d0bda7",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1300-22/swissbuildings3d_3_0_2020_1300-22_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 15556440,
+    "fetched": "2026-11-28T04:33:21+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1300-24_2056_5728.gdb.zip",
+    "sha256": "ad12d32cd2ff6a3ea02734bea881c588c59cb45b7dd8b671a3c1326947f6e027",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1300-24/swissbuildings3d_3_0_2020_1300-24_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 19799625,
+    "fetched": "2026-11-28T04:33:22+00:00",
+    "file": "bld/swissbuildings3d_3_0_2015_1300-42_2056_5728.gdb.zip",
+    "sha256": "1115e8fff2a63cef635c0e3f8499c5725398232243a32613fbd13f78d708bc78",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2015_1300-42/swissbuildings3d_3_0_2015_1300-42_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 15295025,
+    "fetched": "2026-11-28T04:33:22+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-11_2056_5728.gdb.zip",
+    "sha256": "275868282e100944f856dc8cd4bd435f76794ba9baef6bfede100d760f97287c",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-11/swissbuildings3d_3_0_2020_1301-11_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 15769207,
+    "fetched": "2026-11-28T04:40:46+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-12_2056_5728.gdb.zip",
+    "sha256": "2a9b572994249bc74d7251b09f8b595d12216e814c0f20fbe624af230ca7d798",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-12/swissbuildings3d_3_0_2020_1301-12_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 41067225,
+    "fetched": "2026-11-28T04:33:23+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-13_2056_5728.gdb.zip",
+    "sha256": "770a0c46f95554594290a4f80d1a109fca608de8a68be79e5938b0253ab2f6a3",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-13/swissbuildings3d_3_0_2020_1301-13_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 30489609,
+    "fetched": "2026-11-28T04:40:47+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-14_2056_5728.gdb.zip",
+    "sha256": "888eaac1f2a9e65610cd408349e1875913bf16303f228ab2e81ad9b4cf47a91e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-14/swissbuildings3d_3_0_2020_1301-14_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 31218922,
+    "fetched": "2026-11-28T04:33:24+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-31_2056_5728.gdb.zip",
+    "sha256": "ab10845e6426378a52e2182781f95f57a12eedee6f2c296302865ab97945dd31",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-31/swissbuildings3d_3_0_2020_1301-31_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 12272993,
+    "fetched": "2026-11-28T04:40:47+00:00",
+    "file": "bld/swissbuildings3d_3_0_2020_1301-32_2056_5728.gdb.zip",
+    "sha256": "6d8cad1c5168b5bf6fbba1b476976b2883281ef137290161c584eca0025627ae",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2020_1301-32/swissbuildings3d_3_0_2020_1301-32_2056_5728.gdb.zip"
+   },
+   {
+    "bytes": 35402259,
+    "fetched": "2026-11-28T04:30:21+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1333-34_2056_5728.citygml.zip",
+    "sha256": "d27ae4012786d742735d6b88231028b5807dbdd7d1c2fb1962335cc2868f6459",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1333-34/swissbuildings3d_3_0_2024_1333-34_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 53406619,
+    "fetched": "2026-11-28T04:30:22+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1333-43_2056_5728.citygml.zip",
+    "sha256": "bb10d896f332aded552199ebb5779621cf3a5884a456ae21172490a61de9f26e",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1333-43/swissbuildings3d_3_0_2024_1333-43_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 114861,
+    "fetched": "2026-11-28T04:40:47+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1333-44_2056_5728.citygml.zip",
+    "sha256": "a31b76587db2d9850d2d202340286db8d623901c517553621d2bbd633c2aed16",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1333-44/swissbuildings3d_3_0_2024_1333-44_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 51963342,
+    "fetched": "2026-11-28T04:30:23+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-12_2056_5728.citygml.zip",
+    "sha256": "0256f18c8f99598da96b7e7dcdd8efd214d28b376817c4186e2a67411af47f3c",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-12/swissbuildings3d_3_0_2024_1353-12_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 51164003,
+    "fetched": "2026-11-28T04:30:25+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-14_2056_5728.citygml.zip",
+    "sha256": "1179a57354ebb6c65907d2f9c0604f8835c718fbbdd03033b1e06f4b838f2f05",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-14/swissbuildings3d_3_0_2024_1353-14_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 79095645,
+    "fetched": "2026-11-28T04:30:27+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-21_2056_5728.citygml.zip",
+    "sha256": "be17cf578865f4aa21e42faac977b43e2af6441c3495b76a62131a1fe5ea217b",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-21/swissbuildings3d_3_0_2024_1353-21_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 3951013,
+    "fetched": "2026-11-28T04:40:48+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-22_2056_5728.citygml.zip",
+    "sha256": "0892e137184f56ad1ec396078c49b9e93c4743ecf45408f6ce6c635898a8b8cb",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-22/swissbuildings3d_3_0_2024_1353-22_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 13806637,
+    "fetched": "2026-11-28T04:30:27+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-23_2056_5728.citygml.zip",
+    "sha256": "f1f535ef1ffd19b276fd6c1748fdd54546aa068ae5fe82802b277cd29cf14df1",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-23/swissbuildings3d_3_0_2024_1353-23_2056_5728.citygml.zip"
+   },
+   {
+    "bytes": 30868,
+    "fetched": "2026-11-28T04:40:48+00:00",
+    "file": "bld/swissbuildings3d_3_0_2024_1353-24_2056_5728.citygml.zip",
+    "sha256": "09d3298dde66ee8a887da4225d84c083bba1ee2536c6a3af46d3015a6a7b506a",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissbuildings3d_3_0/swissbuildings3d_3_0_2024_1353-24/swissbuildings3d_3_0_2024_1353-24_2056_5728.citygml.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "cableways": {
+  "files": [
+   {
+    "bytes": 1470464,
+    "fetched": "2026-11-27T20:43:47+00:00",
+    "file": "seilbahnen-bundeskonzession_de.gpkg",
+    "sha256": "822075dfbf6cdc30436869e819be6a41b638250bd3c55f6b9c5311de37601b07",
+    "url": "https://data.geo.admin.ch/ch.bav.seilbahnen-bundeskonzession/seilbahnen-bundeskonzession/seilbahnen-bundeskonzession_2056_de.gpkg"
+   }
+  ],
+  "status": "ok"
+ },
+ "capitals": {
+  "files": [
+   {
+    "bytes": 3080,
+    "fetched": "2026-11-27T20:48:02+00:00",
+    "file": "wikidata_canton_capitals.csv",
+    "sha256": "142f8b089d938ed1c331ab7d556dcd316dafe840698965672b28a3c880026ac9",
+    "url": "https://query.wikidata.org/sparql (SPARQL: canton P36 capital, P771 BFS number)"
+   }
+  ],
+  "status": "ok"
+ },
+ "climate": {
+  "files": [
+   {
+    "bytes": 591155,
+    "fetched": "2026-11-27T20:43:47+00:00",
+    "file": "climate_tnormy9120.tif",
+    "sha256": "dc4959ead34e6488af4ac633d7706f8c47c5bc9abaa48e2d8c1961f5827aaf38",
+    "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-climate-normals-grid/ch/ogd-climate-normals-grid.tnormy9120_ch01r.swiss.lv95_19910101000000_19910101000000.tif"
+   },
+   {
+    "bytes": 591155,
+    "fetched": "2026-11-27T20:43:47+00:00",
+    "file": "climate_rnormy9120.tif",
+    "sha256": "b401d8db0a68b18d6bf7f472ba956cf1dc7b718793c9173b195390270157d997",
+    "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-climate-normals-grid/ch/ogd-climate-normals-grid.rnormy9120_ch01r.swiss.lv95_19910101000000_19910101000000.tif"
+   },
+   {
+    "bytes": 591155,
+    "fetched": "2026-11-27T20:43:47+00:00",
+    "file": "climate_snormy9120.tif",
+    "sha256": "bfb75bb29014a6658158ff973bbf41917bd77e7cfff507aab0722e21024012d7",
+    "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-climate-normals-grid/ch/ogd-climate-normals-grid.snormy9120_ch01r.swiss.lv95_19910101000000_19910101000000.tif"
+   }
+  ],
+  "status": "ok"
+ },
+ "communes": {
+  "files": [
+   {
+    "bytes": 268026,
+    "fetched": "2026-11-27T20:43:34+00:00",
+    "file": "bfs_communes_levels_2026-01-01.csv",
+    "sha256": "1d68b882f68753e6b9667ec630035db5585c467338a2fc400da49335230f8776",
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/levels?date=01-01-2026&format=csv"
+   }
+  ],
+  "status": "ok"
+ },
+ "dem": {
+  "files": [
+   {
+    "bytes": 121074135,
+    "fetched": "2026-11-28T14:13:40+00:00",
+    "file": "swissaltiregio_50m.tif",
+    "sha256": "56282ca2d2c9c437193ecd0edfd987f6dff49fdb1e5b001960a75021d7cfc0d6",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio/swissaltiregio_2056_5728.tif (full 10 m resolution, exact 50 m box average centred on multiples of 50 m, E 2455-2870 km N 1040-1330 km)"
+   },
+   {
+    "bytes": 32392063,
+    "fetched": "2026-11-28T14:13:41+00:00",
+    "file": "swissaltiregio_100m.tif",
+    "sha256": "c72f53688a2a4805486e6d881ed12edb9b4c1dd418841e40a9291484e1ae6152",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio/swissaltiregio_2056_5728.tif (full 10 m resolution, exact 100 m block average on the hectare grid, E 2455-2870 km N 1040-1330 km)"
+   }
+  ],
+  "status": "ok"
+ },
+ "elec": {
+  "files": [
+   {
+    "bytes": 19480133,
+    "fetched": "2026-11-27T20:43:46+00:00",
+    "file": "elektrizitaetsproduktionsanlagen.csv.zip",
+    "sha256": "00132bd0ee0f4ce90a4961032f9d2a42245dd01f62570f728a60dfc573fbcc5f",
+    "url": "https://data.geo.admin.ch/ch.bfe.elektrizitaetsproduktionsanlagen/elektrizitaetsproduktionsanlagen/elektrizitaetsproduktionsanlagen_2056.csv.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "foehn": {
+  "files": [
+   {
+    "bytes": 198756177,
+    "fetched": "2026-11-27T20:43:55+00:00",
+    "file": "wald-foehnhaeufigkeit_jahr.tif",
+    "sha256": "ef2d2b0e3e03d8e64f66646165f70436aef950d515ae16ecd209c6dc2a242b14",
+    "url": "https://data.geo.admin.ch/ch.bafu.wald-foehnhaeufigkeit_jahr/wald-foehnhaeufigkeit_jahr/wald-foehnhaeufigkeit_jahr_2056.tif"
+   }
+  ],
+  "status": "ok"
+ },
+ "gtfs": {
+  "files": [
+   {
+    "bytes": 290862770,
+    "fetched": "2026-11-27T20:43:45+00:00",
+    "file": "gtfs_fp2026_20261125.zip",
+    "sha256": "4dac716439c3ac10d43d71a85b3e4f0d7870f8580ed07a2aafdb27bb1fa6c0a6",
+    "url": "https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/1567c1ba-c02e-4b94-a15f-865540b16ecd/download/gtfs_fp2026_20261125.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "history": {
+  "files": [
+   {
+    "bytes": 3789558,
+    "fetched": "2026-11-28T05:59:16+00:00",
+    "file": "hist/inventory_sgi1850_r1992.zip",
+    "sha256": "12b43ca81f4ec200b79043144993268f5055fab743a374e48e12a687129c0a75",
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi1850_r1992.zip"
+   },
+   {
+    "bytes": 5865579,
+    "fetched": "2026-11-28T05:59:17+00:00",
+    "file": "hist/inventory_sgi1931_r2022.zip",
+    "sha256": "563d3f8241f9eb4f770c10d8dc6e09ebc3ba734f08e7c3b70fa41532acc64b8b",
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi1931_r2022.zip"
+   },
+   {
+    "bytes": 4188138,
+    "fetched": "2026-11-28T05:59:17+00:00",
+    "file": "hist/inventory_sgi1973_r1976.zip",
+    "sha256": "69a13fde7b142dd29b2f07a6bf5a4923750b502661995ca518e992a591e86145",
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi1973_r1976.zip"
+   },
+   {
+    "bytes": 9787779,
+    "fetched": "2026-11-28T05:59:17+00:00",
+    "file": "hist/inventory_sgi2016_r2020.zip",
+    "sha256": "36ff3252f24f76f0a93eafaa29086ba63725cc2cc99593deca34c15699e933a7",
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi2016_r2020.zip"
+   },
+   {
+    "bytes": 31276575,
+    "fetched": "2026-11-28T05:59:18+00:00",
+    "file": "hist/inventory_sgi2023_r2026.zip",
+    "sha256": "3dd627a803da9e277b14e271a461c91a41756f0c1ad3e9d4c8688ce17bacb61c",
+    "url": "https://doi.glamos.ch/data/inventory/inventory_sgi2023_r2026.zip"
+   },
+   {
+    "bytes": 19731751,
+    "fetched": "2026-11-28T05:59:18+00:00",
+    "file": "hist/statpop_2010_ha.parquet",
+    "sha256": "f10589f243c20272ab297b3e152ffaa15f4e5c384e9485fe1a62c79d5ff114d9",
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2010/statistik-bevoelkerung_haushalte_2010_ha_2056.parquet"
+   },
+   {
+    "bytes": 21353950,
+    "fetched": "2026-11-28T05:59:19+00:00",
+    "file": "hist/statpop_2015_ha.parquet",
+    "sha256": "bb904a44511253a88d408b47d6a40abd8b56340042ef650574042fd7cb2bf0ca",
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2015/statistik-bevoelkerung_haushalte_2015_ha_2056.parquet"
+   },
+   {
+    "bytes": 21735639,
+    "fetched": "2026-11-28T05:59:20+00:00",
+    "file": "hist/statpop_2020_ha.parquet",
+    "sha256": "fbcc27230061c60f4bf6c497f9ec79310f25cef3774b010f8a9af7c38265eeb1",
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2020/statistik-bevoelkerung_haushalte_2020_ha_2056.parquet"
+   },
+   {
+    "bytes": 125623389,
+    "fetched": "2026-11-28T05:59:26+00:00",
+    "file": "hist/census_1990_ha.csv",
+    "sha256": "28bcb2168c4cc9458011d62e11841089aca25182cfc2796f1506a159eb5e21b3",
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_1990/statistik-bevoelkerung_haushalte_1990_ha_21781.csv"
+   },
+   {
+    "bytes": 191635936,
+    "fetched": "2026-11-28T05:59:33+00:00",
+    "file": "hist/census_2000_ha.csv",
+    "sha256": "681f7f32816c5a301f58d92ba3a314b5b46b48b5c52c262f92248895a2e0ac18",
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2000/statistik-bevoelkerung_haushalte_2000_ha_21781.csv"
+   },
+   {
+    "bytes": 351106,
+    "fetched": "2026-11-28T05:59:34+00:00",
+    "file": "hist/census_1850_2000_gemeinden.json",
+    "sha256": "b760326a7a48a4a93e4ba7bc7a6c7519bde8c559366e908a0023562f1171c5bf",
+    "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-4004000000_101/px-x-4004000000_101.px (POST json-stat2, all regions and years)"
+   },
+   {
+    "bytes": 201813,
+    "fetched": "2026-11-28T06:59:11+00:00",
+    "file": "hist/correspondances_2000_2026_noexchange.csv",
+    "sha256": "5ccedad2b4365cdab692edfea7ab2e58ba93cc79c7be84a430ded3b93e619a05",
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/correspondances?startPeriod=05-12-2000&endPeriod=01-01-2026&format=csv"
+   },
+   {
+    "bytes": 196361,
+    "fetched": "2026-11-28T06:59:11+00:00",
+    "file": "hist/mutations_1848_2000.csv",
+    "sha256": "dc27d405dab31b61c51b66c23e98ab2744b48592ad9925762f24b54551eaae82",
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/mutations?startPeriod=12-09-1848&endPeriod=05-12-2000&format=csv"
+   },
+   {
+    "bytes": 207420,
+    "fetched": "2026-11-28T05:59:34+00:00",
+    "file": "hist/snapshot_2000.csv",
+    "sha256": "db3b0d6e7b1e2919b98f92c1e9be8c1b51150869f0169a514a2d0aaf498c69a4",
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/snapshot?date=05-12-2000&format=csv"
+   },
+   {
+    "bytes": 87353948,
+    "fetched": "2026-11-28T06:59:12+00:00",
+    "file": "hist/GTFS_FP2020_2020-09-02.zip",
+    "sha256": "8b2e2eb45817547f71a752047f9d600911b2ec3d017f7e5e721942c8fcc11177",
+    "url": "https://archive.opentransportdata.swiss/timetable_gtfs/timetable-2020-gtfs2020/GTFS_FP2020_2020-09-02.zip"
+   },
+   {
+    "bytes": 73735578,
+    "fetched": "2026-11-28T06:01:32+00:00",
+    "file": "hist/GTFS_FP2022_2022-03-02_09-15.zip",
+    "sha256": "974ae9dc21ac4d37807706f6176f920f8fdb6af8349bc68ae3b0e84b1551d3bb",
+    "url": "https://archive.opentransportdata.swiss/timetable_gtfs/timetable-2022-gtfs2020/GTFS_FP2022_2022-03-02_09-15.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "hydro": {
+  "files": [
+   {
+    "bytes": 258048,
+    "fetched": "2026-11-27T20:43:46+00:00",
+    "file": "statistik-wasserkraftanlagen.gpkg",
+    "sha256": "1657cfa81e731345ea41aeed0d24d2f2adcce3bc24beb94400a4a8849e43db0f",
+    "url": "https://data.geo.admin.ch/ch.bfe.statistik-wasserkraftanlagen/statistik-wasserkraftanlagen/statistik-wasserkraftanlagen_2056.gpkg"
+   }
+  ],
+  "status": "ok"
+ },
+ "ibex": {
+  "files": [
+   {
+    "bytes": 302211,
+    "fetched": "2026-11-27T20:43:49+00:00",
+    "file": "steinbockkolonien.shp.zip",
+    "sha256": "d8dbbd7f5a02d52dd26db9af21f6655185e3a2935e859e369f129c20b7c2c46f",
+    "url": "https://data.geo.admin.ch/ch.bafu.fauna-steinbockkolonien/fauna-steinbockkolonien/fauna-steinbockkolonien_2056.shp.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "kgs": {
+  "files": [
+   {
+    "bytes": 419938,
+    "fetched": "2026-11-27T20:43:49+00:00",
+    "file": "kulturgueter.xtf.zip",
+    "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+    "url": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "mutations": {
+  "files": [
+   {
+    "bytes": 5900,
+    "fetched": "2026-11-27T20:49:11+00:00",
+    "file": "bfs_mutations_2024_2026.csv",
+    "sha256": "e9a33257cdd9b1ef4de59ce00951bae544204f7c27e34a9a5101ac856cf3ac88",
+    "url": "https://www.agvchapp.bfs.admin.ch/api/communes/mutations?startPeriod=01-01-2024&endPeriod=01-01-2026&includeTerritoryExchange=false&format=csv"
+   }
+  ],
+  "status": "ok"
+ },
+ "names": {
+  "files": [
+   {
+    "bytes": 32619390,
+    "fetched": "2026-11-27T20:43:31+00:00",
+    "file": "swissnames3d_2026.csv.zip",
+    "sha256": "e488e19f10a392e75aec35f7dc0a915dde1fe859b16e86eb36756854424f96dd",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swissnames3d/swissnames3d_2026/swissnames3d_2026_2056.csv.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "national_park": {
+  "files": [
+   {
+    "bytes": 41974,
+    "fetched": "2026-11-27T20:43:48+00:00",
+    "file": "nationalpark.shp.zip",
+    "sha256": "2e65eccf48d0c8c36a00f9f85e82b950af6ac3da23d0dc88e469de8443ad6df9",
+    "url": "https://data.geo.admin.ch/ch.bafu.schutzgebiete-schweizerischer_nationalpark/schutzgebiete-schweizerischer_nationalpark/schutzgebiete-schweizerischer_nationalpark_2056.shp.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "nuclear": {
+  "files": [
+   {
+    "bytes": 126976,
+    "fetched": "2026-11-27T20:43:47+00:00",
+    "file": "kernkraftwerke.gpkg",
+    "sha256": "daa2c096a491a55c0785e85902509735680b36a69f1d5a2cd22abe49ca21d81f",
+    "url": "https://data.geo.admin.ch/ch.bfe.kernkraftwerke/kernkraftwerke/kernkraftwerke_2056.gpkg"
+   }
+  ],
+  "status": "ok"
+ },
+ "rail_load": {
+  "files": [
+   {
+    "bytes": 14884864,
+    "fetched": "2026-11-27T20:43:45+00:00",
+    "file": "belastung-personenverkehr-bahn.gpkg",
+    "sha256": "fa7db23688fa7a8d38252eefcd7f3e751ff726b2d5886abd6d868934874cdf72",
+    "url": "https://data.geo.admin.ch/ch.are.belastung-personenverkehr-bahn/belastung-personenverkehr-bahn/belastung-personenverkehr-bahn_2056.gpkg"
+   }
+  ],
+  "status": "ok"
+ },
+ "skilifts": {
+  "files": [
+   {
+    "bytes": 749568,
+    "fetched": "2026-11-27T20:43:48+00:00",
+    "file": "bahnen-winter.gpkg",
+    "sha256": "a908bf95ee2ee2833d1a01b6d5ff1c998371046fd99dde58f0dd2ccf64ed4c01",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.bahnen-winter/bahnen-winter/bahnen-winter_2056.gpkg"
+   }
+  ],
+  "status": "ok"
+ },
+ "snow": {
+  "files": [
+   {
+    "bytes": 861311560,
+    "fetched": "2026-11-28T06:38:54+00:00",
+    "file": "hist/hs_reference_1991_2020.nc",
+    "sha256": "4550807665ab0d2bc692fc1deff5003e06823dcd4c78d6b5deb1c4190ea4aad6",
+    "url": "https://zhw-b.s3.cloud.switch.ch/envicloud/doi/envidat.759/data.zip (Range read of data_reference/hs_reference_1991_2020.nc only)"
+   }
+  ],
+  "status": "ok"
+ },
+ "statent": {
+  "files": [
+   {
+    "bytes": 184213,
+    "fetched": "2026-11-27T20:43:35+00:00",
+    "file": "statent_gemeinde.json",
+    "sha256": "7f4a001da64d4aa4f5885aaf6f4eabd18e81703fc90737d2a79ffafdc0ff1e88",
+    "url": "https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-0602010000_102/px-x-0602010000_102.px (POST, latest year, all Gemeinden)"
+   }
+  ],
+  "status": "ok"
+ },
+ "statpop": {
+  "files": [
+   {
+    "bytes": 21981838,
+    "fetched": "2026-11-27T20:43:32+00:00",
+    "file": "statpop_2025_ha.parquet",
+    "sha256": "84a889f697c80c37f0855a867680f7763e02b6211bcd8bfaaa701d676632ada9",
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2025/statistik-bevoelkerung_haushalte_2025_ha_2056.parquet"
+   },
+   {
+    "bytes": 783802,
+    "fetched": "2026-11-27T20:43:32+00:00",
+    "file": "statpop_2025_gmde.parquet",
+    "sha256": "edd57f81392a34ba55dadbe2218c3bd274a95f9ac5fefc7f1500158c6cea2906",
+    "url": "https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2025/statistik-bevoelkerung_haushalte_2025_gmde_2056.parquet"
+   }
+  ],
+  "status": "ok"
+ },
+ "timberline": {
+  "files": [
+   {
+    "bytes": 2906986,
+    "fetched": "2026-11-27T20:43:50+00:00",
+    "file": "wald-obere_waldgrenze.tif",
+    "sha256": "430654a2597184d8d27adda27e495d28b65725685de03ac279062de0a0b0cbc2",
+    "url": "https://data.geo.admin.ch/ch.bafu.wald-obere_waldgrenze/wald-obere_waldgrenze/wald-obere_waldgrenze_2056.tif"
+   }
+  ],
+  "status": "ok"
+ },
+ "tlmregio": {
+  "files": [
+   {
+    "bytes": 173676847,
+    "fetched": "2026-11-27T20:43:29+00:00",
+    "file": "swisstlmregio_2026.gpkg.zip",
+    "sha256": "e3920b54d747677618090addd071a5260208f4b00cd41ecc17d5e50dd2da7a12",
+    "url": "https://data.geo.admin.ch/ch.swisstopo.swisstlmregio/swisstlmregio_2026/swisstlmregio_2026_2056.gpkg.zip"
+   }
+  ],
+  "status": "ok"
+ },
+ "unesco_culture": {
+  "files": [
+   {
+    "bytes": 1241088,
+    "fetched": "2026-11-27T20:43:48+00:00",
+    "file": "unesco-weltkulturerbe.gpkg",
+    "sha256": "1e1b12280e29d9dd74616654181bb35fd5ac0fc7175a33e5584fe4c1a57d4419",
+    "url": "https://data.geo.admin.ch/ch.bak.schutzgebiete-unesco_weltkulturerbe/schutzgebiete-unesco_weltkulturerbe/schutzgebiete-unesco_weltkulturerbe_2056.gpkg"
+   }
+  ],
+  "status": "ok"
+ },
+ "unesco_nature": {
+  "files": [
+   {
+    "bytes": 257241,
+    "fetched": "2026-11-27T20:43:48+00:00",
+    "file": "unesco-weltnaturerbe.shp.zip",
+    "sha256": "a902d3f55efe77e3f1eeb35b8098a10d76eb5c473921326e18e7fa751b083d17",
+    "url": "https://data.geo.admin.ch/ch.bafu.unesco-weltnaturerbe/unesco-weltnaturerbe/unesco-weltnaturerbe_2056.shp.zip"
+   }
+  ],
+  "status": "ok"
+ }
+}

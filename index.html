@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Swiss Civ Map: Switzerland in 3D from public open data</title>
+    <meta name="description" content="A Civilization-style hex map of Switzerland in 3D, built entirely from public Swiss open data (swisstopo, FSO, SFOE, MeteoSwiss): 26 cantons as civs, relief, population, jobs, rail, energy, climate and wonders." />
+    <meta name="theme-color" content="#0f1a24" />
+    <link rel="canonical" href="https://map.sovra.ch/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Swiss Civ Map" />
+    <meta property="og:title" content="Swiss Civ Map: Switzerland in 3D from public open data" />
+    <meta property="og:description" content="26 cantons as civs on a 3D hex map of Switzerland: relief, population, jobs, rail, energy, climate and wonders, all from public Swiss open data." />
+    <meta property="og:url" content="https://map.sovra.ch/" />
+    <meta property="og:image" content="https://map.sovra.ch/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="3D relief map of Switzerland with city labels and cantonal borders, rendered by the app from swisstopo data" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Swiss Civ Map: Switzerland in 3D from public open data" />
+    <meta name="twitter:description" content="26 cantons as civs on a 3D hex map of Switzerland: relief, population, jobs, rail, energy, climate and wonders, all from public Swiss open data." />
+    <meta name="twitter:image" content="https://map.sovra.ch/og-image.jpg" />
+    <meta name="twitter:image:alt" content="3D relief map of Switzerland with city labels and cantonal borders, rendered by the app from swisstopo data" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,1 29,8.5 29,23.5 16,31 3,23.5 3,8.5' fill='%23d52b1e'/%3E%3Cpath d='M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z' fill='%23fff'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="labels"></div>
+
+    <header id="hud">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><polygon points="16,1 29,8.5 29,23.5 16,31 3,23.5 3,8.5" fill="#d52b1e" /><path d="M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z" fill="#fff" /></svg>
+        <div><h1 id="title">Swiss Civ Map</h1><div id="subtitle"></div></div>
+      </div>
+      <div class="search-wrap"><input id="search" type="search" autocomplete="off" /><div id="search-results" role="listbox"></div></div>
+      <div id="langs" class="langs"></div>
+      <button id="clean-btn" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 9V4h5M21 9V4h-5M3 15v5h5M21 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="d-only" id="clean-btn-label"></span></button>
+    </header>
+
+    <!-- phone/tablet only (< 900px): button that opens the layers drawer, and the scrim behind the open drawer -->
+    <div id="tl-legend" class="tl-legend" hidden></div>
+    <button id="brush-chip" type="button" class="br-chip" hidden><span id="brush-chip-l"></span><span aria-hidden="true">✕</span></button>
+    <button id="time-chip" type="button" class="tl-chip" hidden><span class="tl-ico" aria-hidden="true">❚❚</span><span id="time-chip-l"></span></button>
+    <button id="layers-btn" aria-controls="controls" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5z" fill="currentColor" opacity=".95" /><path d="m2 12.5 10 5 10-5M2 17l10 5 10-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></svg>
+      <span id="layers-btn-label"></span>
+    </button>
+    <div id="scrim"></div>
+
+    <aside id="controls">
+      <button id="controls-close" class="m-only" aria-label="close">×</button>
+      <!-- collapsible cards: header button with chevron, state kept in localStorage (see main.ts initCards) -->
+      <div class="card" data-card="layers">
+        <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="layers-h"></span><i class="chev"></i></button></h3>
+        <div class="card-b"><div id="layers"></div><div id="legend-m" class="m-only"></div></div>
+      </div>
+      <div class="card" data-card="compare">
+        <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="compare-h"></span><i class="chev"></i></button></h3>
+        <div class="card-b">
+          <div id="cmp-mode" class="seg" role="radiogroup"></div>
+          <div id="cmp-lens" class="cmp-row" hidden><label for="cmp-lens-b" id="cmp-lens-l"></label><select id="cmp-lens-b"></select></div>
+          <div id="cmp-canton" class="cmp-row" hidden><select id="cmp-a" aria-label="A"></select><span class="cmp-vs">↔</span><select id="cmp-b" aria-label="B"></select></div>
+          <p id="cmp-note" class="time-note"></p>
+        </div>
+      </div>
+      <div class="card" data-card="tours">
+        <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="tours-h"></span><i class="chev"></i></button></h3>
+        <div class="card-b"><div id="tours"></div></div>
+      </div>
+      <div class="card" data-card="time">
+        <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="time-h"></span><i class="chev"></i></button></h3>
+        <div class="card-b">
+          <div id="time-themes" class="seg" role="radiogroup"></div>
+          <label class="sld time-sld"><span id="time-year-l"></span><span class="time-track"><input id="time-year" type="range" min="0" max="15" step="1" value="15"><span id="time-ticks" class="time-ticks" aria-hidden="true"></span></span><output id="time-year-o"></output></label>
+          <div class="time-ctrl"><button id="time-play" type="button" class="tl-play" aria-pressed="false"><span class="tl-ico" aria-hidden="true">▶</span><span id="time-play-l"></span></button><span id="time-play-hint" class="tl-hint"></span></div>
+          <p id="time-note" class="time-note" role="status"></p>
+        </div>
+      </div>
+      <div class="card" data-card="sky">
+        <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="sky-h"></span><i class="chev"></i></button></h3>
+        <div class="card-b">
+          <div id="sky-mode" class="seg" role="radiogroup"></div>
+          <label class="sky-sld"><span class="sky-row"><span id="sky-date-l"></span><output id="sky-date-o"></output></span><input id="sky-date" type="range" min="1" max="365" step="1" value="172"></label>
+          <label class="sky-sld sky-real"><span class="sky-row"><span id="sky-time-l"></span><output id="sky-time-o"></output></span><input id="sky-time" type="range" min="0" max="1430" step="10" value="810"></label>
+          <div id="sky-place" class="seg sky-real" role="radiogroup"></div>
+          <label class="opt"><input id="sky-snow" type="checkbox"><span id="sky-snow-l"></span></label>
+          <p id="sky-note" class="time-note"></p>
+        </div>
+      </div>
+      <div class="card" data-card="overlays">
+        <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="overlays-h"></span><i class="chev"></i></button></h3>
+        <div class="card-b"><div id="overlays"></div></div>
+      </div>
+      <div class="card" data-card="view">
+        <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="view-h"></span><i class="chev"></i></button></h3>
+        <div class="card-b"><div id="sliders"></div></div>
+      </div>
+      <div class="ctl-foot">
+        <button id="reset-btn" class="icon">⟲</button>
+        <button id="credits-btn"></button>
+      </div>
+    </aside>
+
+    <aside id="panel">
+      <div class="sheet-bar">
+        <button id="sheet-toggle" aria-controls="panel-body" aria-expanded="false"><span class="grip"></span><span id="sheet-title"></span><span class="chev"></span></button>
+        <button id="sheet-close" aria-label="close">×</button>
+      </div>
+      <div class="tabs"><button id="tab-hex" class="on"></button><button id="tab-gem"></button><button id="tab-civ"></button></div>
+      <div id="panel-body"></div>
+    </aside>
+
+    <div id="legend" class="card" data-card="legend">
+      <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="legend-h"></span><i class="chev"></i></button></h3>
+      <div class="card-b" id="legend-body"></div>
+    </div>
+    <div id="minimap-wrap" class="card" data-card="minimap">
+      <h3 class="card-t"><button class="card-h" aria-expanded="true"><span id="minimap-h"></span><i class="chev"></i></button></h3>
+      <div class="card-b"><canvas id="minimap"></canvas></div>
+    </div>
+
+    <!-- clean view (#clean-btn in the header, or key H) hides every panel; this pill brings them back -->
+    <div id="quick" role="toolbar" aria-label="layers"><button type="button" data-q="roads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 5 21M16 3l3 18M12 4v3m0 4v3m0 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" data-q="rail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3 7 21M15 3l2 18M7.5 7h9M7 12h10M6.5 17h11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" data-q="energy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 5 14h6l-1 8 8-12h-6z" fill="currentColor"/></svg></button><button type="button" data-q="wonders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V10m4 10V10m4 10V10m4 10V10M3 10h18L12 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button></div>
+    <div id="split" hidden><div class="split-line"></div><button id="split-handle" type="button" role="slider" aria-valuemin="5" aria-valuemax="95"><span aria-hidden="true">⇔</span></button><span id="split-a" class="split-tag"></span><span id="split-b" class="split-tag"></span></div>
+    <div id="attrib"><span id="attrib-t"></span><button id="attrib-btn" type="button"></button></div>
+    <button id="restore-btn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg><span id="restore-label"></span><kbd class="d-only">H</kbd></button>
+
+    <!-- step 1: camera tour bar (shown while a tour is loaded) -->
+    <div id="tourbar" hidden>
+      <button id="tour-pp" class="tb-btn"></button>
+      <button id="tour-stop" class="tb-btn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor" /></svg></button>
+      <div class="tb-text"><b id="tour-name"></b><small id="tour-where"></small><div class="tb-prog"><i id="tour-prog"></i></div></div>
+      <button id="tour-share" class="tb-btn"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg></button>
+      <span id="tour-toast" role="status"></span>
+    </div>
+
+    <div id="credits"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="alm-title"><button id="credits-close" aria-label="close">×</button><div id="credits-body"></div></div></div>
+
+    <div id="loading"><div class="spinner"></div><div id="loading-text">Loading…</div></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

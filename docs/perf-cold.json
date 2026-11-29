@@ -1,0 +1,1101 @@
+{
+ "before (7582a79)": {
+  "measured": "2026-11-28T15:50:02.871Z",
+  "result": {
+   "desktop/unthrottled": {
+    "runs": 3,
+    "firstRender": 351,
+    "tti": 432,
+    "untilTti": {
+     "bytes": 3918210,
+     "requests": 38
+    },
+    "total": {
+     "bytes": 5355424,
+     "requests": 62
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3028
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 230859
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "terrain/index.json": {
+      "n": 2,
+      "bytes": 41698
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "relief tiles": {
+      "n": 44,
+      "bytes": 1043350
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867206
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "desktop/fast3g": {
+    "runs": 1,
+    "firstRender": 19704,
+    "tti": 19780,
+    "untilTti": {
+     "bytes": 3617755,
+     "requests": 38
+    },
+    "total": {
+     "bytes": 5355384,
+     "requests": 62
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3028
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 230859
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "terrain/index.json": {
+      "n": 2,
+      "bytes": 41698
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "relief tiles": {
+      "n": 44,
+      "bytes": 1043350
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867166
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "phone/unthrottled": {
+    "runs": 3,
+    "firstRender": 335,
+    "tti": 406,
+    "untilTti": {
+     "bytes": 3731488,
+     "requests": 30
+    },
+    "total": {
+     "bytes": 4598694,
+     "requests": 30
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3028
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 230859
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "terrain/index.json": {
+      "n": 2,
+      "bytes": 41698
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 286620
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867206
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "phone/fast3g": {
+    "runs": 1,
+    "firstRender": 19695,
+    "tti": 19766,
+    "untilTti": {
+     "bytes": 3617755,
+     "requests": 30
+    },
+    "total": {
+     "bytes": 4598654,
+     "requests": 30
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3028
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 230859
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "terrain/index.json": {
+      "n": 2,
+      "bytes": 41698
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 286620
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867166
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   }
+  }
+ },
+ "after item 1": {
+  "measured": "2026-11-28T15:55:55.306Z",
+  "result": {
+   "desktop/unthrottled": {
+    "runs": 3,
+    "firstRender": 317,
+    "tti": 436,
+    "untilTti": {
+     "bytes": 4094078,
+     "requests": 39
+    },
+    "total": {
+     "bytes": 5531292,
+     "requests": 63
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3030
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 231429
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20899
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "relief tiles": {
+      "n": 44,
+      "bytes": 1043350
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867206
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "desktop/fast3g": {
+    "runs": 1,
+    "firstRender": 8803,
+    "tti": 8878,
+    "untilTti": {
+     "bytes": 1558898,
+     "requests": 39
+    },
+    "total": {
+     "bytes": 5531292,
+     "requests": 63
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3030
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 231429
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20899
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "relief tiles": {
+      "n": 44,
+      "bytes": 1043350
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867206
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "phone/unthrottled": {
+    "runs": 3,
+    "firstRender": 299,
+    "tti": 377,
+    "untilTti": {
+     "bytes": 3907356,
+     "requests": 31
+    },
+    "total": {
+     "bytes": 4774562,
+     "requests": 31
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3030
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 231429
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20899
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 286620
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867206
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "phone/fast3g": {
+    "runs": 1,
+    "firstRender": 8753,
+    "tti": 8816,
+    "untilTti": {
+     "bytes": 1558898,
+     "requests": 31
+    },
+    "total": {
+     "bytes": 4774562,
+     "requests": 31
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3030
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 231429
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20899
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 93926
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28359
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 286620
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867206
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   }
+  }
+ },
+ "after items 1-4": {
+  "measured": "2026-11-28T17:01:03.343Z",
+  "result": {
+   "desktop/unthrottled": {
+    "runs": 3,
+    "firstRender": 333,
+    "tti": 417,
+    "untilTti": {
+     "bytes": 3910719,
+     "requests": 31
+    },
+    "total": {
+     "bytes": 4777916,
+     "requests": 31
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3346
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 232499
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20707
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 94292
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28926
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 287856
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867197
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "desktop/fast3g": {
+    "runs": 1,
+    "firstRender": 8820,
+    "tti": 8898,
+    "untilTti": {
+     "bytes": 1562261,
+     "requests": 31
+    },
+    "total": {
+     "bytes": 4777879,
+     "requests": 31
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3346
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 232499
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20707
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 94292
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28926
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 287856
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867160
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "phone/unthrottled": {
+    "runs": 3,
+    "firstRender": 313,
+    "tti": 457,
+    "untilTti": {
+     "bytes": 3910719,
+     "requests": 31
+    },
+    "total": {
+     "bytes": 4777916,
+     "requests": 31
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3346
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 232499
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20707
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 94292
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28926
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 287856
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867197
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   },
+   "phone/fast3g": {
+    "runs": 1,
+    "firstRender": 8798,
+    "tti": 8934,
+    "untilTti": {
+     "bytes": 1562261,
+     "requests": 31
+    },
+    "total": {
+     "bytes": 4777879,
+     "requests": 31
+    },
+    "byType": {
+     "index.html": {
+      "n": 1,
+      "bytes": 3346
+     },
+     "assets (js/css)": {
+      "n": 2,
+      "bytes": 232499
+     },
+     "terrain/index.json": {
+      "n": 1,
+      "bytes": 20707
+     },
+     "terrain/landcover-c4.bin": {
+      "n": 1,
+      "bytes": 148549
+     },
+     "terrain/lakesd-c4.bin": {
+      "n": 1,
+      "bytes": 47546
+     },
+     "terrain/border.bin": {
+      "n": 1,
+      "bytes": 43118
+     },
+     "terrain/hexelev.json": {
+      "n": 1,
+      "bytes": 25056
+     },
+     "terrain/lakelevels.bin": {
+      "n": 1,
+      "bytes": 94292
+     },
+     "data/tours.json": {
+      "n": 1,
+      "bytes": 1458
+     },
+     "data/hexes.json": {
+      "n": 1,
+      "bytes": 466214
+     },
+     "data/world.json": {
+      "n": 1,
+      "bytes": 162694
+     },
+     "data/meta.json": {
+      "n": 1,
+      "bytes": 28926
+     },
+     "relief tiles": {
+      "n": 12,
+      "bytes": 287856
+     },
+     "geo/geo.json": {
+      "n": 1,
+      "bytes": 867160
+     },
+     "data/names.json": {
+      "n": 1,
+      "bytes": 17836
+     },
+     "buildings/*": {
+      "n": 1,
+      "bytes": 1150
+     },
+     "terrain/landcover.bin": {
+      "n": 1,
+      "bytes": 1840133
+     },
+     "terrain/lakesd.bin": {
+      "n": 1,
+      "bytes": 393442
+     },
+     "terrain/snow/m11.bin": {
+      "n": 1,
+      "bytes": 95897
+     }
+    },
+    "errors": [],
+    "warnings": []
+   }
+  }
+ }
+}

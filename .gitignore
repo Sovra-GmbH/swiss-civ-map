@@ -1,0 +1,14 @@
+node_modules/
+dist/
+data/raw/
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+*.tar
+*.tar.gz
+.idea/
+.vscode/

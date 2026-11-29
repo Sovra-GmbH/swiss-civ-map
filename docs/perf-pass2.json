@@ -1,0 +1,381 @@
+{
+ "date": "2026-11-28T05:10:17.676Z",
+ "views": {
+  "pass2-overview": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.66,
+   "frameMsP95": 18.5,
+   "cpuMsMean": 2.8,
+   "triangles": 1673209,
+   "drawCalls": 99,
+   "terrainTiles": 42,
+   "terrainTriangles": 1462272,
+   "tilesLoaded": 53,
+   "tileBytes": 1819066,
+   "trees": 0,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 0
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-alps": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.69,
+   "frameMsP95": 18.7,
+   "cpuMsMean": 2.9,
+   "triangles": 2769861,
+   "drawCalls": 124,
+   "terrainTiles": 71,
+   "terrainTriangles": 2471936,
+   "tilesLoaded": 144,
+   "tileBytes": 4942368,
+   "trees": 10493,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 0
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-alps-x1": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.67,
+   "frameMsP95": 18.7,
+   "cpuMsMean": 2.77,
+   "triangles": 1705873,
+   "drawCalls": 70,
+   "terrainTiles": 43,
+   "terrainTriangles": 1497088,
+   "tilesLoaded": 144,
+   "tileBytes": 4942368,
+   "trees": 12017,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 0
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-city": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.7,
+   "frameMsP95": 18.9,
+   "cpuMsMean": 3.13,
+   "triangles": 2632781,
+   "drawCalls": 132,
+   "terrainTiles": 48,
+   "terrainTriangles": 1671168,
+   "tilesLoaded": 215,
+   "tileBytes": 7379230,
+   "trees": 7478,
+   "buildings": {
+    "cities": 1,
+    "buildings": 19592,
+    "triangles": 378930,
+    "bytes": 714762
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-lake-forest": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.68,
+   "frameMsP95": 20.6,
+   "cpuMsMean": 3.49,
+   "triangles": 4783269,
+   "drawCalls": 289,
+   "terrainTiles": 85,
+   "terrainTriangles": 2959360,
+   "tilesLoaded": 317,
+   "tileBytes": 10880074,
+   "trees": 41207,
+   "buildings": {
+    "cities": 2,
+    "buildings": 26450,
+    "triangles": 519764,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-cantons": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.64,
+   "frameMsP95": 18.8,
+   "cpuMsMean": 3.23,
+   "triangles": 2517253,
+   "drawCalls": 230,
+   "terrainTiles": 64,
+   "terrainTriangles": 2228224,
+   "tilesLoaded": 542,
+   "tileBytes": 18602524,
+   "trees": 41207,
+   "buildings": {
+    "cities": 1,
+    "buildings": 6858,
+    "triangles": 140834,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-population": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.63,
+   "frameMsP95": 20.5,
+   "cpuMsMean": 3.3,
+   "triangles": 2811893,
+   "drawCalls": 211,
+   "terrainTiles": 47,
+   "terrainTriangles": 1636352,
+   "tilesLoaded": 564,
+   "tileBytes": 19357608,
+   "trees": 32072,
+   "buildings": {
+    "cities": 1,
+    "buildings": 6858,
+    "triangles": 140834,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-rail": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.64,
+   "frameMsP95": 20.1,
+   "cpuMsMean": 3.44,
+   "triangles": 3276923,
+   "drawCalls": 275,
+   "terrainTiles": 65,
+   "terrainTriangles": 2263040,
+   "tilesLoaded": 621,
+   "tileBytes": 21313962,
+   "trees": 32072,
+   "buildings": {
+    "cities": 1,
+    "buildings": 6858,
+    "triangles": 140834,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-valais": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.72,
+   "frameMsP95": 19.6,
+   "cpuMsMean": 2.85,
+   "triangles": 5144713,
+   "drawCalls": 488,
+   "terrainTiles": 108,
+   "terrainTriangles": 3760128,
+   "tilesLoaded": 816,
+   "tileBytes": 28006752,
+   "trees": 32072,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-rhine": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.69,
+   "frameMsP95": 20.2,
+   "cpuMsMean": 3.46,
+   "triangles": 4048855,
+   "drawCalls": 230,
+   "terrainTiles": 86,
+   "terrainTriangles": 2994176,
+   "tilesLoaded": 943,
+   "tileBytes": 32365646,
+   "trees": 44485,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-geneva": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.69,
+   "frameMsP95": 19.4,
+   "cpuMsMean": 3.22,
+   "triangles": 2911971,
+   "drawCalls": 178,
+   "terrainTiles": 56,
+   "terrainTriangles": 1949696,
+   "tilesLoaded": 1018,
+   "tileBytes": 34939796,
+   "trees": 47401,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-jura": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 17.1,
+   "frameMsP95": 20.6,
+   "cpuMsMean": 3.55,
+   "triangles": 3169619,
+   "drawCalls": 174,
+   "terrainTiles": 62,
+   "terrainTriangles": 2158592,
+   "tilesLoaded": 1112,
+   "tileBytes": 38166064,
+   "trees": 45070,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-ticino": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 17.43,
+   "frameMsP95": 19.1,
+   "cpuMsMean": 3.68,
+   "triangles": 2958271,
+   "drawCalls": 142,
+   "terrainTiles": 62,
+   "terrainTriangles": 2158592,
+   "tilesLoaded": 1208,
+   "tileBytes": 41460976,
+   "trees": 48517,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 976022
+   },
+   "bootMs": 177,
+   "pixelRatio": 1
+  },
+  "pass2-mobile-overview": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.7,
+   "frameMsP95": 19,
+   "cpuMsMean": 1.98,
+   "triangles": 628729,
+   "drawCalls": 69,
+   "terrainTiles": 12,
+   "terrainTriangles": 417792,
+   "tilesLoaded": 12,
+   "tileBytes": 411864,
+   "trees": 0,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 0
+   },
+   "bootMs": 176,
+   "pixelRatio": 2
+  },
+  "pass2-mobile-alps": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.69,
+   "frameMsP95": 18.3,
+   "cpuMsMean": 2.44,
+   "triangles": 1112025,
+   "drawCalls": 62,
+   "terrainTiles": 27,
+   "terrainTriangles": 940032,
+   "tilesLoaded": 56,
+   "tileBytes": 1922032,
+   "trees": 5340,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 0
+   },
+   "bootMs": 176,
+   "pixelRatio": 2
+  },
+  "pass2-mobile-hex": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.63,
+   "frameMsP95": 18.9,
+   "cpuMsMean": 2.75,
+   "triangles": 1140941,
+   "drawCalls": 167,
+   "terrainTiles": 16,
+   "terrainTriangles": 557056,
+   "tilesLoaded": 139,
+   "tileBytes": 4770758,
+   "trees": 9654,
+   "buildings": {
+    "cities": 0,
+    "buildings": 0,
+    "triangles": 0,
+    "bytes": 0
+   },
+   "bootMs": 176,
+   "pixelRatio": 2
+  },
+  "pass2-mobile-city": {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+   "frameMsMean": 16.67,
+   "frameMsP95": 21.8,
+   "cpuMsMean": 3.12,
+   "triangles": 1056321,
+   "drawCalls": 74,
+   "terrainTiles": 8,
+   "terrainTriangles": 278528,
+   "tilesLoaded": 166,
+   "tileBytes": 5697452,
+   "trees": 7854,
+   "buildings": {
+    "cities": 1,
+    "buildings": 19592,
+    "triangles": 378930,
+    "bytes": 714762
+   },
+   "bootMs": 176,
+   "pixelRatio": 2
+  }
+ },
+ "desktopLoad": {
+  "viewport": "1600x960",
+  "interactiveMs": 203,
+  "overviewSettledMs": 819
+ },
+ "mobileLoad": {
+  "viewport": "390x844@3 (emulated on this machine)",
+  "interactiveMs": 200,
+  "overviewSettledMs": 799
+ },
+ "assets": {
+  "distMB": 52.1,
+  "terrainMB": 42.6,
+  "terrainFiles": 2156,
+  "geoMB": 2.68,
+  "buildingsMB": 2.88,
+  "dataMB": 3.26,
+  "jsKB": 614.9
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "grid": "landcover (public/terrain/index.json), 1 bit per cell, row-major, little-endian bit order",
+ "months": 12,
+ "files": "snow/m01.bin ... snow/m12.bin",
+ "snowline_grid": {
+  "e0": 2474000.0,
+  "n1": 1324000.0,
+  "cell": 4000.0,
+  "w": 93,
+  "h": 67,
+  "window_km": 12,
+  "step_km": 4
+ },
+ "cover_cm": 5.0,
+ "rule": "50 m cell cover = smoothstep(line-60, line+60, elev) * (1 - smoothstep(40, 60, slope)); 100 m cell = snow if mean >= 0.5",
+ "source": "SLF, Richter & Marty (2026), doi:10.16904/envidat.759, CC BY 4.0 (SPASS-based 1991-2020 climatology); elevation swissALTIRegio",
+ "stats": {
+  "9": {
+   "cells": 39859,
+   "covered_ge5cm": 677,
+   "max_cm": 43.9,
+   "windows_all_snow": 1,
+   "windows_no_snow": 2643,
+   "snowline_windows": 380,
+   "snowline_median_m": 3055,
+   "snowline_p10_m": 2814,
+   "snow_km2": 584.0,
+   "file_bytes": 14812
+  },
+  "10": {
+   "cells": 39859,
+   "covered_ge5cm": 2920,
+   "max_cm": 111.6,
+   "windows_all_snow": 9,
+   "windows_no_snow": 2018,
+   "snowline_windows": 1005,
+   "snowline_median_m": 2632,
+   "snowline_p10_m": 2411,
+   "snow_km2": 3105.2,
+   "file_bytes": 49988
+  },
+  "11": {
+   "cells": 39859,
+   "covered_ge5cm": 14957,
+   "max_cm": 163.4,
+   "windows_all_snow": 189,
+   "windows_no_snow": 1132,
+   "snowline_windows": 1891,
+   "snowline_median_m": 1572,
+   "snowline_p10_m": 1306,
+   "snow_km2": 16202.8,
+   "file_bytes": 95597
+  },
+  "12": {
+   "cells": 39859,
+   "covered_ge5cm": 23877,
+   "max_cm": 230.1,
+   "windows_all_snow": 855,
+   "windows_no_snow": 730,
+   "snowline_windows": 2293,
+   "snowline_median_m": 966,
+   "snowline_p10_m": 747,
+   "snow_km2": 25911.0,
+   "file_bytes": 98553
+  },
+  "1": {
+   "cells": 39859,
+   "covered_ge5cm": 27850,
+   "max_cm": 292.5,
+   "windows_all_snow": 1263,
+   "windows_no_snow": 453,
+   "snowline_windows": 2570,
+   "snowline_median_m": 761,
+   "snowline_p10_m": 546,
+   "snow_km2": 30295.4,
+   "file_bytes": 98872
+  },
+  "2": {
+   "cells": 39859,
+   "covered_ge5cm": 27821,
+   "max_cm": 359.9,
+   "windows_all_snow": 1248,
+   "windows_no_snow": 473,
+   "snowline_windows": 2550,
+   "snowline_median_m": 768,
+   "snowline_p10_m": 560,
+   "snow_km2": 30237.2,
+   "file_bytes": 98133
+  },
+  "3": {
+   "cells": 39859,
+   "covered_ge5cm": 23411,
+   "max_cm": 406.7,
+   "windows_all_snow": 846,
+   "windows_no_snow": 769,
+   "snowline_windows": 2254,
+   "snowline_median_m": 984,
+   "snowline_p10_m": 778,
+   "snow_km2": 25453.6,
+   "file_bytes": 97853
+  },
+  "4": {
+   "cells": 39859,
+   "covered_ge5cm": 18357,
+   "max_cm": 468.0,
+   "windows_all_snow": 379,
+   "windows_no_snow": 983,
+   "snowline_windows": 2040,
+   "snowline_median_m": 1297,
+   "snowline_p10_m": 1086,
+   "snow_km2": 19893.9,
+   "file_bytes": 97481
+  },
+  "5": {
+   "cells": 39859,
+   "covered_ge5cm": 13192,
+   "max_cm": 548.1,
+   "windows_all_snow": 121,
+   "windows_no_snow": 1228,
+   "snowline_windows": 1795,
+   "snowline_median_m": 1706,
+   "snowline_p10_m": 1423,
+   "snow_km2": 14314.3,
+   "file_bytes": 94732
+  },
+  "6": {
+   "cells": 39859,
+   "covered_ge5cm": 7880,
+   "max_cm": 608.7,
+   "windows_all_snow": 34,
+   "windows_no_snow": 1513,
+   "snowline_windows": 1510,
+   "snowline_median_m": 2176,
+   "snowline_p10_m": 1820,
+   "snow_km2": 8523.0,
+   "file_bytes": 80529
+  },
+  "7": {
+   "cells": 39859,
+   "covered_ge5cm": 2868,
+   "max_cm": 625.2,
+   "windows_all_snow": 11,
+   "windows_no_snow": 2077,
+   "snowline_windows": 946,
+   "snowline_median_m": 2618,
+   "snowline_p10_m": 2414,
+   "snow_km2": 2799.7,
+   "file_bytes": 45890
+  },
+  "8": {
+   "cells": 39859,
+   "covered_ge5cm": 1330,
+   "max_cm": 616.3,
+   "windows_all_snow": 5,
+   "windows_no_snow": 2421,
+   "snowline_windows": 602,
+   "snowline_median_m": 2821,
+   "snowline_p10_m": 2658,
+   "snow_km2": 1220.7,
+   "file_bytes": 26060
+  }
+ }
+}
